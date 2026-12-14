@@ -327,13 +327,13 @@
                             class="bg-white p-5 rounded-xl border border-slate-200 hover:border-amber-600 hover:shadow-md transition cursor-pointer group">
                             <div class="flex items-center justify-between mb-2">
                                 <span
-                                    class="text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-50 px-2.5 py-1 rounded-md">Stub
-                                    Page</span>
+                                    class="text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded-md">Active
+                                    Section</span>
                                 <i class="fa-solid fa-arrow-right text-slate-400 group-hover:text-amber-600 transition"></i>
                             </div>
                             <h3 class="font-bold text-slate-900">Section 3: Leadership &amp; Collaboration</h3>
-                            <p class="text-xs text-slate-500 mt-1">PLO 3: Planned showcase for design team leadership and
-                                learning facilitation.</p>
+                            <p class="text-xs text-slate-500 mt-1">PLO 3: Teaching module artifact, rationale, and learning
+                                facilitation reflection.</p>
                         </div>
 
                         <div onclick="switchTab('sec4')"
@@ -449,21 +449,24 @@
                                 <tr class="bg-slate-50/60 hover:bg-slate-50 transition">
                                     <td class="px-5 py-4 align-top">
                                         <span
-                                            class="inline-block bg-amber-100 text-amber-800 font-mono text-xs px-2 py-0.5 rounded font-semibold mb-1">[FUTURE ARTIFACT PLACEHOLDER]</span>
-                                        <p class="text-xs text-slate-600 font-medium mt-1">Planned: Teaching Module for Transformative Learning Project</p>
-                                        <p class="text-xs text-slate-400 mt-0.5">To be added in Section 3</p>
+                                            class="inline-block bg-emerald-100 text-emerald-800 font-mono text-xs px-2 py-0.5 rounded font-semibold mb-1">ACTIVE ARTIFACT</span>
+                                        <p class="text-xs text-slate-600 font-medium mt-1">Understanding Stereotypes and Biases in Classroom Participations</p>
+                                        <button onclick="switchTab('sec3')"
+                                            class="mt-2 text-xs font-medium text-navy-800 hover:underline inline-flex items-center gap-1 cursor-pointer">
+                                            View in Section 3 <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                        </button>
                                     </td>
                                     <td class="px-5 py-4 align-top">
                                         <span class="font-bold text-navy-900 block mb-1">PLO 3: Design Team Leadership &amp; Learning Facilitation</span>
                                         <p class="text-xs text-slate-600">Exhibit design team leadership and effective learning facilitation across stakeholder groups.</p>
                                     </td>
                                     <td class="px-5 py-4 align-top">
-                                        <span class="font-semibold text-slate-800 block mb-1">2.2 Leader / 2.4 Collaborator / 2.6 Facilitator</span>
-                                        <p class="text-xs text-slate-600">Foster learner ownership of learning and collaborate with colleagues to improve practice.</p>
+                                        <span class="font-semibold text-slate-800 block mb-1">2.5b, 2.5c Designer / 2.6c Facilitator</span>
+                                        <p class="text-xs text-slate-600">Design learning activities around objectives and facilitate learning through interactive, reflective methods.</p>
                                     </td>
                                     <td class="px-5 py-4 align-top">
-                                        <span class="font-semibold text-slate-800 block mb-1">Co-Agency with Peers &amp; Community; Taking Responsibility</span>
-                                        <p class="text-xs text-slate-600">Collaborative leadership and shared accountability for educational outcomes.</p>
+                                        <span class="font-semibold text-slate-800 block mb-1">Creating New Value; Reconciling Tensions &amp; Dilemmas; Taking Responsibility</span>
+                                        <p class="text-xs text-slate-600">Challenge assumptions and stereotypes while developing fair, inclusive, and responsible classroom practices.</p>
                                     </td>
                                 </tr>
 
@@ -904,27 +907,40 @@
             <!-- ===================================================================== -->
             <section id="page-sec3" class="page-section hidden">
                 <div
-                    class="bg-white rounded-2xl p-8 sm:p-14 shadow-sm border border-slate-200 text-center max-w-3xl mx-auto">
-                    <div
-                        class="w-16 h-16 rounded-2xl bg-amber-50 text-amber-600 border border-amber-200 flex items-center justify-center mx-auto text-2xl mb-5">
-                        <i class="fa-solid fa-people-group"></i>
-                    </div>
-                    <span
-                        class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider mb-3">
-                        Section 3 • Focus: MA EDIN PLO 3
-                    </span>
-                    <h1 class="text-2xl sm:text-3xl font-serif font-bold text-navy-900 mb-4">
-                        Section 3 – Leadership and Collaboration
-                    </h1>
-                    <div class="bg-slate-50 rounded-xl p-6 border border-slate-200 text-left sm:text-center">
-                        <p id="stub-sec3-text" class="text-slate-700 text-base sm:text-lg leading-relaxed font-medium">
-                            "Coming Soon: This section will showcase projects and experiences demonstrating leadership,
-                            teamwork, collaboration, stakeholder engagement, and learning facilitation."
-                        </p>
-                        <button onclick="copyText('stub-sec3-text', this)"
-                            class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-navy-800 bg-white border border-slate-300 px-3 py-1.5 rounded-lg hover:bg-slate-100 transition cursor-pointer">
-                            <i class="fa-regular fa-copy"></i> Copy Stub Text
-                        </button>
+                    class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-200 space-y-6">
+                    <div class="space-y-6">
+                        <div class="bg-amber-50/60 rounded-xl p-5 border border-amber-200/80">
+                            <h3 class="text-sm font-bold uppercase tracking-wider text-amber-900 mb-2">Rationale</h3>
+                            <div class="text-slate-700 text-sm sm:text-base leading-relaxed space-y-3">
+                                <p>The teaching module named “Understanding Stereotypes and Biases in Classroom Participations” focused on exploring stereotypes and biases in classroom participation, and their impact on teacher-student relationships. Activities such as Inner-Outer Circle, empathic listening, video analysis, SWOT analysis, group discussions, and reflections have been integrated into this module, which consists of four sections. These approaches give educators an opportunity to critically examine existing assumptions, consider different viewpoints, and develop positive attitudes as alternatives to stereotypes.</p>
+                                <p>This artifact is strongly related to PLO 3: it demonstrates the competence to develop learning activities designed around specific learning objectives, and guide participants’ learning process through various interactive methods. The systematic sequencing of activities, collaboration, and emphasis on reflection demonstrate a creative and innovative approach. Through this, the module contributes to the development of a more conscious, fair, and responsible approach to the classroom environment among teachers.</p>
+                            </div>
+                        </div>
+
+                        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-6">
+                            <div class="grid gap-5 md:grid-cols-[minmax(0,18rem)_minmax(0,1fr)] md:items-center">
+                                <a href="./artifacts/Understanding-Stereotypes-and-Biases-Teaching-Module.pptx"
+                                    download="Understanding-Stereotypes-and-Biases-Teaching-Module.pptx"
+                                    class="block overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+                                    aria-label="Download the teaching module presentation">
+                                    <img src="./artifacts/teaching-module-cover.jpg"
+                                        alt="First slide of Understanding Stereotypes and Biases in Classroom Participation"
+                                        class="aspect-video w-full object-cover">
+                                </a>
+                                <div class="space-y-4">
+                                    <div>
+                                        <h3 class="font-bold text-slate-800">Understanding Stereotypes and Biases in Classroom Participation</h3>
+                                        <p class="mt-1 text-sm text-slate-500">Teaching module presentation • PowerPoint</p>
+                                    </div>
+                                <a href="./artifacts/Understanding-Stereotypes-and-Biases-Teaching-Module.pptx"
+                                    download="Understanding-Stereotypes-and-Biases-Teaching-Module.pptx"
+                                    class="inline-flex items-center justify-center gap-2 rounded-lg bg-navy-800 px-4 py-2.5 text-sm font-semibold text-white hover:bg-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-800 focus:ring-offset-2">
+                                    <i class="fa-solid fa-download" aria-hidden="true"></i>
+                                    Download Artifact
+                                </a>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -990,10 +1006,84 @@
             </section>
 
             <section id="page-sec3-reflection" class="page-section hidden">
-                <div class="bg-white rounded-2xl p-8 sm:p-14 shadow-sm border border-slate-200 text-center max-w-3xl mx-auto">
-                    <span class="inline-block px-3 py-1 rounded-full bg-navy-100 text-navy-800 text-xs font-bold uppercase tracking-wider mb-3">Section 3 Reflection</span>
-                    <h1 class="text-2xl sm:text-3xl font-serif font-bold text-navy-900">Reflection</h1>
-                    <p class="mt-4 text-slate-600">Reflection content for Section 3 will be added here.</p>
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-200 space-y-6">
+                    <div class="border-b border-slate-200 pb-4">
+                        <span class="text-xs font-bold uppercase tracking-wider text-navy-800">Critical Reflection Narrative</span>
+                        <h1 class="mt-1 text-2xl sm:text-3xl font-serif font-bold text-navy-900">
+                            Section 3 Reflection: What, So What, Now What
+                        </h1>
+                    </div>
+
+                    <div class="space-y-5">
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+                            <h2 class="font-bold text-navy-900 text-base mb-2 flex items-center gap-2">
+                                <span class="w-6 h-6 rounded-full bg-navy-800 text-white text-xs flex items-center justify-center">1</span>
+                                What?
+                            </h2>
+                            <div class="text-sm text-slate-700 leading-relaxed space-y-3">
+                                <p>I decided to choose “Understanding Stereotypes and Biases in Classroom Participation” teaching module for this section, as it demonstrates the competencies of designing the learning process, developing collaboration among students, and facilitating the learning process. The main objective of the module, structured around four sections, is to help teachers explore stereotypes and biases in the classroom, analyze their impacts, and identify strategies to minimize them. Activities such as Inner-Outer Circle, Empathic listening, video analysis, SWOT analysis, group discussions, and reflections have been integrated into this module. These learning activities encourage participants not only to acquire information but also to critically reflect on their own beliefs and consider different perspectives.</p>
+                                <p>One more reason for choosing this artifact is its strong connection to PLO 3. PLO 3 is aimed at developing competencies in teamwork, instructional design, and learning facilitation. The activities in the module are structured to enable participants to collaboratively analyze student interaction, share ideas, and discuss problems. Tuckman (1965) illustrates team development through forming, storming, norming, and performing stages. This approach helps to explain the importance of clear objectives, collaboration, and mutual understanding in collaborative learning.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+                            <h2 class="font-bold text-navy-900 text-base mb-2 flex items-center gap-2">
+                                <span class="w-6 h-6 rounded-full bg-navy-800 text-white text-xs flex items-center justify-center">2</span>
+                                So What?
+                            </h2>
+                            <div class="text-sm text-slate-700 leading-relaxed space-y-3">
+                                <p>Working on this module helped me recognize that effective teaching requires more than sharing knowledge; it also means creating an environment where participants feel confident sharing their thoughts and respectfully listening to others. Specifically, the Empathic listening activity focuses on understanding others’ perspectives and experiences without judging them. Edmondson (1999) emphasizes that psychological safety in teams encourages participants to ask questions and openly discuss their mistakes. This viewpoint enabled me to recognize more thoroughly the importance of activities in the module that are based on open communication and mutual respect.</p>
+                                <p>Furthermore, analyzing stereotypes requires participants to critically review their assumptions and viewpoints. Devine (1989) explains that stereotypes can automatically become active, but people can consciously regulate and re-evaluate them. Brookfield (2017) considers critical reflection a process of deeply analyzing teachers’ viewpoints, beliefs, and practices. In this regard, the activity “From Stereotypes to Strengths” in the module encourages participants to identify negative generalizations and address them in a positive and constructive way.</p>
+                                <p>Through this artifact, I recognized the importance of considering students’ experiences and needs to create an inclusive learning environment. Gay (2018) emphasizes that culturally responsive teaching considers students’ cultural experiences and individual characteristics in the learning process. This relates to stereotypes based on gender, behavior, physical appearance, and academic ability addressed in the module. Transformative learning theory, as defined by Mezirow (1991), demonstrates that people can develop new insights by critically analyzing and revising their existing assumptions. Therefore, the aim of this module is not only to identify stereotypes but also to design a learning experience that encourages participants to re-evaluate their viewpoints.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+                            <h2 class="font-bold text-navy-900 text-base mb-2 flex items-center gap-2">
+                                <span class="w-6 h-6 rounded-full bg-navy-800 text-white text-xs flex items-center justify-center">3</span>
+                                Now What?
+                            </h2>
+                            <div class="text-sm text-slate-700 leading-relaxed space-y-3">
+                                <p>In my future career, I intend to continue designing instructional activities based on collaboration and active participant engagement. To achieve this, I will pay particular attention to setting objectives, encouraging open communication, respecting different viewpoints, and working together to solve problems. Wenger (1998) describes learning as a social process shaped through collaborative activities and shared experiences. This approach provides an essential theoretical foundation for creating a collaborative learning environment and using participants’ experiences effectively in the future.</p>
+                                <p>Moreover, I intend to use this module in my future work, gather participants’ perspectives on the module, and improve it based on the results.</p>
+                                <p>Overall, this artifact helped me recognize that effective facilitation, collaboration, and instructional design within the scope of PLO 3 are closely interconnected competencies.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-200">
+                        <div class="flex items-center justify-between mb-3">
+                            <h2 class="text-base font-serif font-bold text-navy-900">References</h2>
+                            <button onclick="copyText('sec3-refs', this)"
+                                class="text-xs text-navy-700 hover:text-navy-900 font-medium flex items-center gap-1 cursor-pointer">
+                                <i class="fa-regular fa-copy"></i> Copy APA References
+                            </button>
+                        </div>
+                        <div id="sec3-refs"
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-200 text-xs sm:text-sm text-slate-800 space-y-3 font-serif leading-relaxed">
+                            <p class="pl-8 -indent-8">
+                                Brookfield, S. D. (2017). <em>Becoming a critically reflective teacher</em> (2nd ed.). Jossey-Bass.
+                            </p>
+                            <p class="pl-8 -indent-8">
+                                Devine, P. G. (1989). Stereotypes and prejudice: Their automatic and controlled components. <em>Journal of Personality and Social Psychology</em>, <em>56</em>(1), 5–18. https://doi.org/10.1037/0022-3514.56.1.5
+                            </p>
+                            <p class="pl-8 -indent-8">
+                                Edmondson, A. (1999). Psychological safety and learning behavior in work teams. <em>Administrative Science Quarterly</em>, <em>44</em>(2), 350–383. https://doi.org/10.2307/2666999
+                            </p>
+                            <p class="pl-8 -indent-8">
+                                Gay, G. (2018). <em>Culturally responsive teaching: Theory, research, and practice</em> (3rd ed.). Teachers College Press.
+                            </p>
+                            <p class="pl-8 -indent-8">
+                                Mezirow, J. (1991). <em>Transformative dimensions of adult learning</em>. Jossey-Bass.
+                            </p>
+                            <p class="pl-8 -indent-8">
+                                Tuckman, B. W. (1965). Developmental sequence in small groups. <em>Psychological Bulletin</em>, <em>63</em>(6), 384–399. https://doi.org/10.1037/h0022100
+                            </p>
+                            <p class="pl-8 -indent-8">
+                                Wenger, E. (1998). <em>Communities of practice: Learning, meaning, and identity</em>. Cambridge University Press.
+                            </p>
+                        </div>
+                    </div>
                 </div>
             </section>
 
