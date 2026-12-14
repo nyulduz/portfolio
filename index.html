@@ -67,7 +67,7 @@
                         <button onclick="switchTab('home')" data-nav="home"
                             class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Welcome</button>
                         <button onclick="switchTab('matrix')" data-nav="matrix"
-                            class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Competency Matrix</button>
+                            class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Competency Metrics</button>
                         <div class="relative group">
                             <button class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Section 1 <i class="fa-solid fa-chevron-down ml-1 text-[9px]"></i></button>
                             <div class="absolute left-0 top-full hidden group-hover:block group-focus-within:block bg-white border border-slate-200 rounded-xl shadow-lg py-2 w-44 z-50">
@@ -84,25 +84,28 @@
                         </div>
                         <div class="relative group">
                             <button class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Section 3 <i class="fa-solid fa-chevron-down ml-1 text-[9px]"></i></button>
-                            <div class="absolute left-0 top-full hidden group-hover:block group-focus-within:block bg-white border border-slate-200 rounded-xl shadow-lg py-2 w-44 z-50">
+                            <div class="absolute left-0 top-full hidden group-hover:block group-focus-within:block bg-white border border-slate-200 rounded-xl shadow-lg py-2 w-56 z-50">
                                 <button onclick="switchTab('sec3')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Artifact &amp; Rationale</button>
                                 <button onclick="switchTab('sec3-reflection')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Reflection</button>
                             </div>
                         </div>
                         <div class="relative group">
                             <button class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Section 4 <i class="fa-solid fa-chevron-down ml-1 text-[9px]"></i></button>
-                            <div class="absolute left-0 top-full hidden group-hover:block group-focus-within:block bg-white border border-slate-200 rounded-xl shadow-lg py-2 w-44 z-50">
-                                <button onclick="switchTab('sec4')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Artifact &amp; Rationale</button>
+                            <div class="absolute left-0 top-full hidden group-hover:block group-focus-within:block bg-white border border-slate-200 rounded-xl shadow-lg py-2 w-56 z-50">
+                                <button onclick="switchTab('sec4')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Artifact 1: Case Study</button>
+                                <button onclick="switchTab('sec4-artifact2')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Artifact 2: Digital Storytelling</button>
                                 <button onclick="switchTab('sec4-reflection')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Reflection</button>
                             </div>
                         </div>
                         <div class="relative group">
                             <button class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Section 5 <i class="fa-solid fa-chevron-down ml-1 text-[9px]"></i></button>
-                            <div class="absolute left-0 top-full hidden group-hover:block group-focus-within:block bg-white border border-slate-200 rounded-xl shadow-lg py-2 w-44 z-50">
+                            <div class="absolute left-0 top-full hidden group-hover:block group-focus-within:block bg-white border border-slate-200 rounded-xl shadow-lg py-2 w-56 z-50">
                                 <button onclick="switchTab('sec5')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Artifact &amp; Rationale</button>
                                 <button onclick="switchTab('sec5-reflection')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Reflection</button>
                             </div>
                         </div>
+                        <button onclick="switchTab('references')" data-nav="references"
+                            class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">References</button>
                     </nav>
 
                     <!-- Mobile Menu Button -->
@@ -124,7 +127,7 @@
                     (Home)</button>
                 <button onclick="switchTab('matrix'); toggleMobileMenu();" data-nav="matrix"
                     class="mobile-nav-btn w-full text-left block px-3 py-2.5 rounded-lg text-base font-medium">Competency
-                    Alignment Matrix</button>
+                    Metrics</button>
                 <details class="rounded-lg">
                     <summary class="cursor-pointer px-3 py-2.5 text-base font-medium">Section 1</summary>
                     <button onclick="switchTab('sec1'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Artifact &amp; Rationale</button>
@@ -142,7 +145,8 @@
                 </details>
                 <details class="rounded-lg">
                     <summary class="cursor-pointer px-3 py-2.5 text-base font-medium">Section 4</summary>
-                    <button onclick="switchTab('sec4'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Artifact &amp; Rationale</button>
+                    <button onclick="switchTab('sec4'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Artifact 1: Case Study</button>
+                    <button onclick="switchTab('sec4-artifact2'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Artifact 2: Digital Storytelling</button>
                     <button onclick="switchTab('sec4-reflection'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Reflection</button>
                 </details>
                 <details class="rounded-lg">
@@ -150,6 +154,8 @@
                     <button onclick="switchTab('sec5'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Artifact &amp; Rationale</button>
                     <button onclick="switchTab('sec5-reflection'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Reflection</button>
                 </details>
+                <button onclick="switchTab('references'); toggleMobileMenu();" data-nav="references"
+                    class="mobile-nav-btn w-full text-left block px-3 py-2.5 rounded-lg text-base font-medium">References</button>
             </div>
         </header>
 
@@ -282,6 +288,14 @@
                 <!-- Portfolio Architecture Quick-Navigation Cards -->
                 <div>
                     <h2 class="text-xl font-bold text-navy-900 mb-4">Portfolio Architecture &amp; Sections</h2>
+                    <nav class="mb-5 flex flex-wrap gap-2" aria-label="Portfolio sections">
+                        <button onclick="switchTab('sec1')" class="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-navy-800 hover:border-navy-800 hover:bg-slate-50">Section 1</button>
+                        <button onclick="switchTab('sec2')" class="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-navy-800 hover:border-navy-800 hover:bg-slate-50">Section 2</button>
+                        <button onclick="switchTab('sec3')" class="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-navy-800 hover:border-navy-800 hover:bg-slate-50">Section 3</button>
+                        <button onclick="switchTab('sec4')" class="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-navy-800 hover:border-navy-800 hover:bg-slate-50">Section 4</button>
+                        <button onclick="switchTab('sec5')" class="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-navy-800 hover:border-navy-800 hover:bg-slate-50">Section 5</button>
+                        <button onclick="switchTab('references')" class="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-navy-800 hover:border-navy-800 hover:bg-slate-50">References</button>
+                    </nav>
                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                         <div onclick="switchTab('matrix')"
                             class="bg-white p-5 rounded-xl border border-slate-200 hover:border-navy-800 hover:shadow-md transition cursor-pointer group">
@@ -331,35 +345,35 @@
                                     Section</span>
                                 <i class="fa-solid fa-arrow-right text-slate-400 group-hover:text-amber-600 transition"></i>
                             </div>
-                            <h3 class="font-bold text-slate-900">Section 3: Leadership &amp; Collaboration</h3>
-                            <p class="text-xs text-slate-500 mt-1">PLO 3: Teaching module artifact, rationale, and learning
-                                facilitation reflection.</p>
+                            <h3 class="font-bold text-slate-900">Section 3: Team Leaders and Trainers</h3>
+                            <p class="text-xs text-slate-500 mt-1">PLO 3: Design team leadership and learning facilitation
+                                through an instructional teaching module.</p>
                         </div>
 
                         <div onclick="switchTab('sec4')"
                             class="bg-white p-5 rounded-xl border border-slate-200 hover:border-amber-600 hover:shadow-md transition cursor-pointer group">
                             <div class="flex items-center justify-between mb-2">
                                 <span
-                                    class="text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-50 px-2.5 py-1 rounded-md">Stub
-                                    Page</span>
+                                    class="text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded-md">Active
+                                    Section</span>
                                 <i class="fa-solid fa-arrow-right text-slate-400 group-hover:text-amber-600 transition"></i>
                             </div>
-                            <h3 class="font-bold text-slate-900">Section 4: Prof. Development &amp; Lifelong Learning</h3>
-                            <p class="text-xs text-slate-500 mt-1">PLO 4: Planned showcase for continuous growth and
-                                research-informed practice.</p>
+                            <h3 class="font-bold text-slate-900">Section 4: Lifelong Learning or Leadership Demonstration Artifact</h3>
+                            <p class="text-xs text-slate-500 mt-1">PLO 4: Case study and digital storytelling artifacts
+                                demonstrating continuous professional growth.</p>
                         </div>
 
                         <div onclick="switchTab('sec5')"
                             class="bg-white p-5 rounded-xl border border-slate-200 hover:border-amber-600 hover:shadow-md transition cursor-pointer group">
                             <div class="flex items-center justify-between mb-2">
                                 <span
-                                    class="text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-50 px-2.5 py-1 rounded-md">Stub
-                                    Page</span>
+                                    class="text-xs font-bold uppercase tracking-wider text-navy-800 bg-navy-100 px-2.5 py-1 rounded-md">Digital
+                                    Badge Notebook</span>
                                 <i class="fa-solid fa-arrow-right text-slate-400 group-hover:text-amber-600 transition"></i>
                             </div>
-                            <h3 class="font-bold text-slate-900">Section 5: Future Directions</h3>
-                            <p class="text-xs text-slate-500 mt-1">Capstone synthesis of future professional goals and
-                                sustained educational innovation.</p>
+                            <h3 class="font-bold text-slate-900">Section 5: Digital Badge Notebook</h3>
+                            <p class="text-xs text-slate-500 mt-1">PLO 4: A demonstration of lifelong learning through
+                                the Digital Badge Notebook.</p>
                         </div>
                     </div>
                 </div>
@@ -397,7 +411,7 @@
                                 </tr>
                             </thead>
                             <tbody class="divide-y divide-slate-200 bg-white">
-                                <!-- Row 1: PLO 1 -->
+                                <!-- Section 1 -->
                                 <tr class="hover:bg-slate-50 transition">
                                     <td class="px-5 py-4 align-top">
                                         <span class="font-bold text-navy-900 block">WebQuest: Job Hunting Abroad</span>
@@ -409,19 +423,17 @@
                                     </td>
                                     <td class="px-5 py-4 align-top">
                                         <span class="font-bold text-navy-900 block mb-1">PLO 1: Creativity &amp; Innovative Thinking</span>
-                                        <p class="text-xs text-slate-600">Promote and cultivate creativity and innovative thinking for learning, service, and leadership (also connects to PLO 2 interdisciplinary problem-solving).</p>
+                                        <p class="text-xs text-slate-600">Promote and cultivate creativity and innovative thinking for learning, service, and leadership.</p>
                                     </td>
                                     <td class="px-5 py-4 align-top">
-                                        <span class="font-semibold text-slate-800 block mb-1">2.5 Designer (2.5.b)</span>
-                                        <p class="text-xs text-slate-600">Design authentic, learner-driven activities and environments that recognize and accommodate learner variability.</p>
+                                        <span class="font-semibold text-base text-slate-800 block mb-1">ISTE 2.5b — Designer</span>
                                     </td>
                                     <td class="px-5 py-4 align-top">
                                         <span class="font-semibold text-slate-800 block mb-1">Creating New Value; Taking Responsibility</span>
-                                        <p class="text-xs text-slate-600">Developing innovative solutions to authentic challenges and fostering independent learner agency.</p>
                                     </td>
                                 </tr>
 
-                                <!-- Row 2: PLO 2 -->
+                                <!-- Section 2 -->
                                 <tr class="hover:bg-slate-50 transition">
                                     <td class="px-5 py-4 align-top">
                                         <span class="font-bold text-navy-900 block">Transformative Learning Interview: Educator Professional Experiences</span>
@@ -433,24 +445,21 @@
                                     </td>
                                     <td class="px-5 py-4 align-top">
                                         <span class="font-bold text-navy-900 block mb-1">PLO 2: Instructional Methods &amp; Transformative Learning</span>
-                                        <p class="text-xs text-slate-600">Apply instructional methods, technology, transformative learning, and interdisciplinary problem-solving (also connects to PLO 3 &amp; PLO 4 reflective growth).</p>
+                                        <p class="text-xs text-slate-600">Apply instructional methods, technology, transformative learning, and interdisciplinary problem-solving.</p>
                                     </td>
                                     <td class="px-5 py-4 align-top">
-                                        <span class="font-semibold text-slate-800 block mb-1">2.1 Learner (2.1.c)</span>
-                                        <p class="text-xs text-slate-600">Stay current with research that supports improved student learning outcomes and critically reflect on professional practice.</p>
+                                        <span class="font-semibold text-base text-slate-800 block mb-1">ISTE 2.1c — Learner</span>
                                     </td>
                                     <td class="px-5 py-4 align-top">
                                         <span class="font-semibold text-slate-800 block mb-1">Reconciling Tensions &amp; Dilemmas; Taking Responsibility</span>
-                                        <p class="text-xs text-slate-600">Examining disorienting dilemmas, shifting assumptions, and adapting pedagogy to support diverse learners.</p>
                                     </td>
                                 </tr>
 
-                                <!-- Row 3: PLO 3 (Planned / Future) -->
+                                <!-- Section 3 -->
                                 <tr class="bg-slate-50/60 hover:bg-slate-50 transition">
                                     <td class="px-5 py-4 align-top">
-                                        <span
-                                            class="inline-block bg-emerald-100 text-emerald-800 font-mono text-xs px-2 py-0.5 rounded font-semibold mb-1">ACTIVE ARTIFACT</span>
-                                        <p class="text-xs text-slate-600 font-medium mt-1">Understanding Stereotypes and Biases in Classroom Participations</p>
+                                        <span class="font-bold text-navy-900 block">Understanding Stereotypes and Biases in Classroom Participations</span>
+                                        <p class="text-xs text-slate-500 mt-1">Course: EDIN 5624 – Transformative Learning, Teaching Module Project</p>
                                         <button onclick="switchTab('sec3')"
                                             class="mt-2 text-xs font-medium text-navy-800 hover:underline inline-flex items-center gap-1 cursor-pointer">
                                             View in Section 3 <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
@@ -458,36 +467,72 @@
                                     </td>
                                     <td class="px-5 py-4 align-top">
                                         <span class="font-bold text-navy-900 block mb-1">PLO 3: Design Team Leadership &amp; Learning Facilitation</span>
-                                        <p class="text-xs text-slate-600">Exhibit design team leadership and effective learning facilitation across stakeholder groups.</p>
+                                        <p class="text-xs text-slate-600">Develop competencies as design team leaders and learning facilitators.</p>
                                     </td>
                                     <td class="px-5 py-4 align-top">
-                                        <span class="font-semibold text-slate-800 block mb-1">2.5b, 2.5c Designer / 2.6c Facilitator</span>
-                                        <p class="text-xs text-slate-600">Design learning activities around objectives and facilitate learning through interactive, reflective methods.</p>
+                                        <span class="font-semibold text-base text-slate-800 block mb-1">ISTE 2.5b, 2.5c — Designer; 2.6c — Facilitator</span>
                                     </td>
                                     <td class="px-5 py-4 align-top">
                                         <span class="font-semibold text-slate-800 block mb-1">Creating New Value; Reconciling Tensions &amp; Dilemmas; Taking Responsibility</span>
-                                        <p class="text-xs text-slate-600">Challenge assumptions and stereotypes while developing fair, inclusive, and responsible classroom practices.</p>
                                     </td>
                                 </tr>
 
-                                <!-- Row 4: PLO 4 (Planned / Future) -->
+                                <!-- Section 4 -->
                                 <tr class="bg-slate-50/60 hover:bg-slate-50 transition">
                                     <td class="px-5 py-4 align-top">
-                                        <span
-                                            class="inline-block bg-amber-100 text-amber-800 font-mono text-xs px-2 py-0.5 rounded font-semibold mb-1">[FUTURE ARTIFACT PLACEHOLDER]</span>
-                                        <p class="text-xs text-slate-400 mt-1">To be added in Section 4</p>
+                                        <span class="font-bold text-navy-900 block">The Fear of Failure Case Study</span>
+                                        <p class="text-xs text-slate-500 mt-1">EDIN 5420 — Writing and Information Literacy, Case Study Analysis</p>
+                                        <button onclick="switchTab('sec4')"
+                                            class="mt-2 text-xs font-medium text-navy-800 hover:underline inline-flex items-center gap-1 cursor-pointer">
+                                            View in Section 4.1 <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                        </button>
+                                        <span class="font-bold text-navy-900 block mt-4">Inclusive Education Digital Storytelling</span>
+                                        <p class="text-xs text-slate-500 mt-1">EDIN 5650 4T — Design Thinking, Digital Storytelling</p>
+                                        <button onclick="switchTab('sec4-artifact2')"
+                                            class="mt-2 text-xs font-medium text-navy-800 hover:underline inline-flex items-center gap-1 cursor-pointer">
+                                            View in Section 4.2 <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                        </button>
                                     </td>
                                     <td class="px-5 py-4 align-top">
                                         <span class="font-bold text-navy-900 block mb-1">PLO 4: Lifelong Learning &amp; Collaborative Leadership</span>
-                                        <p class="text-xs text-slate-600">Demonstrate continuous professional growth, research-informed practice, and lifelong learning.</p>
+                                        <p class="text-xs text-slate-600">Engage in lifelong learning for continuous improvement in professional practice and collaborative leadership.</p>
                                     </td>
                                     <td class="px-5 py-4 align-top">
-                                        <span class="font-semibold text-slate-800 block mb-1">2.1 Learner / 2.7 Analyst</span>
-                                        <p class="text-xs text-slate-600">Engage in ongoing professional learning networks and use evidence to refine instruction.</p>
+                                        <div class="mb-4">
+                                            <span class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Artifact 4.1</span>
+                                            <span class="font-semibold text-base text-slate-800 block">ISTE 2.1a — Learner</span>
+                                            <span class="font-semibold text-base text-slate-800 block">ISTE 2.1c — Learner</span>
+                                        </div>
+                                        <div>
+                                            <span class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Artifact 4.2</span>
+                                            <span class="font-semibold text-base text-slate-800 block">ISTE 2.5b — Designer</span>
+                                            <span class="font-semibold text-base text-slate-800 block">ISTE 2.6b — Facilitator</span>
+                                        </div>
                                     </td>
                                     <td class="px-5 py-4 align-top">
-                                        <span class="font-semibold text-slate-800 block mb-1">Anticipation–Action–Reflection (AAR) Cycle</span>
-                                        <p class="text-xs text-slate-600">Continuous iterative learning and professional self-renewal.</p>
+                                        <span class="font-semibold text-slate-800 block mb-1">Taking Responsibility; Creating New Value; Reconciling Tensions &amp; Dilemmas</span>
+                                    </td>
+                                </tr>
+
+                                <!-- Section 5 -->
+                                <tr class="hover:bg-slate-50 transition">
+                                    <td class="px-5 py-4 align-top">
+                                        <span class="font-bold text-navy-900 block">Digital Badge Notebook: My Lifelong Learning Journey</span>
+                                        <p class="text-xs text-slate-500 mt-1">EDIN 6001 5T — Integrated Studies: Education and Innovation</p>
+                                        <button onclick="switchTab('sec5')"
+                                            class="mt-2 text-xs font-medium text-navy-800 hover:underline inline-flex items-center gap-1 cursor-pointer">
+                                            View in Section 5 <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                        </button>
+                                    </td>
+                                    <td class="px-5 py-4 align-top">
+                                        <span class="font-bold text-navy-900 block mb-1">PLO 4: Lifelong Learning &amp; Collaborative Leadership</span>
+                                        <p class="text-xs text-slate-600">Engage in lifelong learning for continuous improvement in professional practice and collaborative leadership.</p>
+                                    </td>
+                                    <td class="px-5 py-4 align-top">
+                                        <span class="font-semibold text-base text-slate-800 block mb-1">ISTE 2.1a, 2.1b, 2.1c — Learner</span>
+                                    </td>
+                                    <td class="px-5 py-4 align-top">
+                                        <span class="font-semibold text-slate-800 block mb-1">Taking Responsibility; Creating New Value</span>
                                     </td>
                                 </tr>
                             </tbody>
@@ -909,6 +954,25 @@
                 <div
                     class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-200 space-y-6">
                     <div class="space-y-6">
+                        <div class="border-b border-slate-200 pb-4">
+                            <span class="text-xs font-bold uppercase tracking-wider text-navy-800">Section 3</span>
+                            <h1 class="mt-1 text-2xl sm:text-3xl font-serif font-bold text-navy-900">Team Leaders and Trainers</h1>
+                        </div>
+
+                        <div class="rounded-xl border border-navy-100 bg-navy-50 p-5">
+                            <h2 class="text-sm font-bold uppercase tracking-wider text-navy-900 mb-2">PLO 3: Design Team Leadership and Learning Facilitation</h2>
+                            <p class="text-slate-700 text-sm sm:text-base leading-relaxed">Develop competencies as design team leaders and learning facilitators by leading teams in instructional design, facilitating workshops, mentoring colleagues, and guiding collaborative learning processes.</p>
+                        </div>
+
+                        <div>
+                            <h2 class="text-sm font-bold uppercase tracking-wider text-slate-500 mb-2">ISTE Educator Alignment</h2>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">ISTE 2.5b Designer</span>
+                                <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">ISTE 2.5c Designer</span>
+                                <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">ISTE 2.6c Facilitator</span>
+                            </div>
+                        </div>
+
                         <div class="bg-amber-50/60 rounded-xl p-5 border border-amber-200/80">
                             <h3 class="text-sm font-bold uppercase tracking-wider text-amber-900 mb-2">Rationale</h3>
                             <div class="text-slate-700 text-sm sm:text-base leading-relaxed space-y-3">
@@ -917,29 +981,72 @@
                             </div>
                         </div>
 
-                        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-6">
-                            <div class="grid gap-5 md:grid-cols-[minmax(0,18rem)_minmax(0,1fr)] md:items-center">
-                                <a href="./artifacts/Understanding-Stereotypes-and-Biases-Teaching-Module.pptx"
-                                    download="Understanding-Stereotypes-and-Biases-Teaching-Module.pptx"
-                                    class="block overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
-                                    aria-label="Download the teaching module presentation">
-                                    <img src="./artifacts/teaching-module-cover.jpg"
-                                        alt="First slide of Understanding Stereotypes and Biases in Classroom Participation"
-                                        class="aspect-video w-full object-cover">
-                                </a>
-                                <div class="space-y-4">
-                                    <div>
-                                        <h3 class="font-bold text-slate-800">Understanding Stereotypes and Biases in Classroom Participation</h3>
-                                        <p class="mt-1 text-sm text-slate-500">Teaching module presentation • PowerPoint</p>
+                        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-[#f6f4ee] shadow-sm">
+                            <div class="grid md:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
+                                <div class="flex flex-col justify-center bg-navy-900 p-6 text-white sm:p-9">
+                                    <span class="mb-5 inline-flex w-fit items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-100">
+                                        <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>
+                                        Graduate teaching model · 26 pages
+                                    </span>
+                                    <h3 class="max-w-xl font-serif text-2xl font-bold leading-tight sm:text-3xl">
+                                        Understanding Stereotypes and Biases
+                                        <span class="mt-2 block text-lg font-normal text-slate-200 sm:text-xl">in Classroom Participation</span>
+                                    </h3>
+                                    <p class="mt-5 max-w-lg text-sm leading-relaxed text-slate-200">
+                                        A four-session learning design for examining assumptions, listening across perspectives, and building more equitable classroom participation.
+                                    </p>
+                                    <p class="mt-4 text-xs font-medium tracking-wide text-slate-300">
+                                        EDIN 5624 2T F2 2025 · Transformative Learning · Teaching Module Project
+                                    </p>
+                                    <div class="mt-7 flex flex-wrap gap-3">
+                                        <a href="./artifacts/Understanding-Stereotypes-and-Biases-Teaching-Module.pdf"
+                                            target="_blank" rel="noopener"
+                                            class="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-4 py-2.5 text-sm font-semibold text-navy-900 transition hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-navy-900">
+                                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                            Open original PDF
+                                        </a>
+                                        <a href="#teaching-module-viewer"
+                                            class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/30 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-navy-900">
+                                            View below
+                                            <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+                                        </a>
                                     </div>
-                                <a href="./artifacts/Understanding-Stereotypes-and-Biases-Teaching-Module.pptx"
-                                    download="Understanding-Stereotypes-and-Biases-Teaching-Module.pptx"
-                                    class="inline-flex items-center justify-center gap-2 rounded-lg bg-navy-800 px-4 py-2.5 text-sm font-semibold text-white hover:bg-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-800 focus:ring-offset-2">
-                                    <i class="fa-solid fa-download" aria-hidden="true"></i>
-                                    Download Artifact
-                                </a>
                                 </div>
+                                <a href="./artifacts/Understanding-Stereotypes-and-Biases-Teaching-Module.pdf"
+                                    target="_blank" rel="noopener"
+                                    class="flex items-center justify-center p-5 sm:p-8"
+                                    aria-label="Open the original teaching module PDF">
+                                    <img src="./artifacts/teaching-module-cover.jpg"
+                                        alt="Original cover slide for Understanding Stereotypes and Biases in Classroom Interactions"
+                                        class="w-full max-w-xl rounded-lg border border-slate-200 bg-white shadow-lg">
+                                </a>
                             </div>
+                        </div>
+
+                        <div id="teaching-module-viewer" class="scroll-mt-24 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+                            <div class="flex flex-col gap-3 border-b border-slate-200 bg-[#f6f4ee] px-5 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+                                <div>
+                                    <h3 class="font-bold text-navy-900">Explore the complete teaching model</h3>
+                                    <p class="mt-1 text-sm text-slate-600">The original PDF is embedded below for in-page viewing.</p>
+                                </div>
+                                <a href="./artifacts/Understanding-Stereotypes-and-Biases-Teaching-Module.pdf"
+                                    target="_blank" rel="noopener"
+                                    class="inline-flex w-fit items-center gap-2 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm font-semibold text-navy-900 transition hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-navy-800 focus:ring-offset-2">
+                                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                    Open in new tab
+                                </a>
+                            </div>
+                            <iframe
+                                src="./artifacts/Understanding-Stereotypes-and-Biases-Teaching-Module.pdf#view=FitH"
+                                title="Full original 26-page teaching module PDF"
+                                class="h-[70vh] min-h-[560px] w-full bg-slate-100 sm:h-[80vh] sm:min-h-[720px]"
+                                loading="lazy"></iframe>
+                            <p class="border-t border-slate-200 px-5 py-3 text-sm text-slate-600">
+                                If the document does not appear in your browser,
+                                <a href="./artifacts/Understanding-Stereotypes-and-Biases-Teaching-Module.pdf"
+                                    target="_blank" rel="noopener"
+                                    class="font-semibold text-navy-800 underline underline-offset-2">open the original PDF directly</a>.
+                            </p>
                         </div>
                     </div>
                 </div>
@@ -949,28 +1056,215 @@
             <!-- PAGE 6: SECTION 4 — PROFESSIONAL DEVELOPMENT & LIFELONG LEARNING (STUB) -->
             <!-- ===================================================================== -->
             <section id="page-sec4" class="page-section hidden">
-                <div
-                    class="bg-white rounded-2xl p-8 sm:p-14 shadow-sm border border-slate-200 text-center max-w-3xl mx-auto">
-                    <div
-                        class="w-16 h-16 rounded-2xl bg-amber-50 text-amber-600 border border-amber-200 flex items-center justify-center mx-auto text-2xl mb-5">
-                        <i class="fa-solid fa-book-open-reader"></i>
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-200 space-y-6">
+                    <div class="border-b border-slate-200 pb-4">
+                        <span class="text-xs font-bold uppercase tracking-wider text-navy-800">Artifact 1</span>
+                        <h1 class="mt-1 text-2xl sm:text-3xl font-serif font-bold text-navy-900">Section 4: Lifelong Learning or Leadership Demonstration Artifact</h1>
+                        <p class="mt-2 text-slate-600">The Impact of Fear of Failure on Students' Classroom Participation</p>
                     </div>
-                    <span
-                        class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider mb-3">
-                        Section 4 • Focus: MA EDIN PLO 4
-                    </span>
-                    <h1 class="text-2xl sm:text-3xl font-serif font-bold text-navy-900 mb-4">
-                        Section 4 – Professional Development and Lifelong Learning
-                    </h1>
-                    <div class="bg-slate-50 rounded-xl p-6 border border-slate-200 text-left sm:text-center">
-                        <p id="stub-sec4-text" class="text-slate-700 text-base sm:text-lg leading-relaxed font-medium">
-                            "Coming Soon: This section will demonstrate continuous professional growth, research-informed
-                            practice, collaboration, and lifelong learning."
-                        </p>
-                        <button onclick="copyText('stub-sec4-text', this)"
-                            class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-navy-800 bg-white border border-slate-300 px-3 py-1.5 rounded-lg hover:bg-slate-100 transition cursor-pointer">
-                            <i class="fa-regular fa-copy"></i> Copy Stub Text
-                        </button>
+
+                    <div class="rounded-xl border border-navy-100 bg-navy-50 p-5">
+                        <h2 class="text-sm font-bold uppercase tracking-wider text-navy-900 mb-2">PLO 4: Lifelong Learning and Collaborative Leadership</h2>
+                        <p class="text-slate-700 text-sm sm:text-base leading-relaxed">Engage in lifelong learning for continuous improvement in professional practice and collaborative leadership by implementing evidence-informed strategies, participating in professional learning communities, and applying new knowledge to practice.</p>
+                    </div>
+
+                    <div>
+                        <h2 class="text-sm font-bold uppercase tracking-wider text-slate-500 mb-2">Course</h2>
+                        <p class="text-slate-800">EDIN 5420 — Writing and Information Literacy, Case Study Analysis</p>
+                    </div>
+
+                    <div>
+                        <h2 class="text-sm font-bold uppercase tracking-wider text-slate-500 mb-2">Alignment</h2>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">PLO 4</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">ISTE 2.1a — Set professional learning goals</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">ISTE 2.1c — Stay current with research</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">OECD — Taking Responsibility</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">OECD — Creating New Value</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-amber-50/60 rounded-xl p-5 border border-amber-200/80">
+                        <h2 class="text-sm font-bold uppercase tracking-wider text-amber-900 mb-2">Rationale</h2>
+                        <div class="text-slate-700 text-sm sm:text-base leading-relaxed space-y-3">
+                            <p>This research focused on exploring the impact of fear of failure on first-grade economics students’ participation in English language lessons. The case study includes data collection through observations, questionnaires, and interviews with five professors and some students. This approach provides an opportunity to examine the issue from various viewpoints, identify the impacts on students’ classroom participation, and analyze the collected data.</p>
+                            <p>This artifact is relatively connected to PLO 4: the research demonstrates the importance of examining challenges in the education process based on evidence and applying research findings to support professional practice. The research helped me recognize the importance of understanding the underlying reasons behind students’ behavior and grounding educational decisions on the results of observation and analysis, rather than assumptions.</p>
+                        </div>
+                    </div>
+
+                    <div class="overflow-hidden rounded-2xl border border-slate-300 bg-navy-900 shadow-sm">
+                        <div class="flex flex-col gap-3 px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
+                            <div class="text-white">
+                                <p class="text-xs font-bold uppercase tracking-[0.18em] text-slate-300">Graduate Research Artifact</p>
+                                <h3 class="mt-1 text-lg font-serif font-bold">The Impact of Fear of Failure on Students' Classroom Participation</h3>
+                            </div>
+                            <span class="inline-flex w-fit items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold text-white">
+                                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+                                11-page PDF
+                            </span>
+                        </div>
+
+                        <div class="bg-slate-200 p-3 sm:p-5">
+                            <div class="mx-auto max-w-4xl rounded-lg border border-slate-300 bg-[#f8f5ed] p-2 shadow-2xl">
+                                <div class="mb-2 flex items-center justify-between px-2 py-1">
+                                    <p class="text-xs font-bold uppercase tracking-wider text-navy-900">
+                                        <i class="fa-solid fa-magnifying-glass mr-1.5" aria-hidden="true"></i>
+                                        PDF Document Preview
+                                    </p>
+                                    <a href="./artifacts/Case-Study-Analyses-Final.pdf"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="text-xs font-semibold text-navy-800 underline-offset-2 hover:underline">
+                                        Open document
+                                        <i class="fa-solid fa-arrow-up-right-from-square ml-1" aria-hidden="true"></i>
+                                    </a>
+                                </div>
+                                <a href="./artifacts/Case-Study-Analyses-Final.pdf"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="block rounded-md border border-slate-300 bg-white shadow-inner"
+                                    aria-label="Open the complete original case study analysis PDF">
+                                    <iframe src="./artifacts/Case-Study-Analyses-Final.pdf#view=FitH&page=1"
+                                        title="Original Fear of Failure case study analysis PDF"
+                                        class="h-[28rem] w-full rounded-md bg-white sm:h-[34rem]"></iframe>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col gap-3 px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
+                            <p class="text-sm text-slate-200">
+                                <i class="fa-solid fa-circle-check mr-1.5 text-slate-100" aria-hidden="true"></i>
+                                Original academic document • View, explore, or download
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <a href="./artifacts/Case-Study-Analyses-Final.pdf"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/30 bg-white px-4 py-2.5 text-sm font-semibold text-navy-900 hover:bg-slate-100">
+                                    <i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i>
+                                    View Full PDF
+                                </a>
+                                <a href="./artifacts/Case-Study-Analyses-Final.pdf"
+                                    download="Case-Study-Analyses-Final.pdf"
+                                    class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/30 px-4 py-2.5 text-sm font-semibold text-white hover:bg-white/10">
+                                    <i class="fa-solid fa-download" aria-hidden="true"></i>
+                                    Download PDF
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="page-sec4-artifact2" class="page-section hidden">
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-200 space-y-6">
+                    <div class="border-b border-slate-200 pb-4">
+                        <span class="text-xs font-bold uppercase tracking-wider text-navy-800">Artifact 2</span>
+                        <h1 class="mt-1 text-2xl sm:text-3xl font-serif font-bold text-navy-900">Section 4: Lifelong Learning or Leadership Demonstration Artifact</h1>
+                        <p class="mt-2 text-slate-600">Inclusive Education: Problems and Solutions</p>
+                    </div>
+
+                    <div>
+                        <h2 class="text-sm font-bold uppercase tracking-wider text-slate-500 mb-2">Course</h2>
+                        <p class="text-slate-800">EDIN 5650 4T — Design Thinking, Digital Storytelling</p>
+                    </div>
+
+                    <div>
+                        <h2 class="text-sm font-bold uppercase tracking-wider text-slate-500 mb-2">Alignment</h2>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">PLO 4</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">ISTE 2.5b — Design authentic learning activities</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">ISTE 2.6b — Manage technology to support student learning</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">OECD — Creating New Value</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">OECD — Reconciling Tensions and Dilemmas</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-amber-50/60 rounded-xl p-5 border border-amber-200/80">
+                        <h2 class="text-sm font-bold uppercase tracking-wider text-amber-900 mb-2">Rationale</h2>
+                        <div class="text-slate-700 text-sm sm:text-base leading-relaxed space-y-3">
+                            <p>This artifact is a collaborative digital storytelling project focused on exploring issues in inclusive education and their practical solutions. In the project, animated materials and presentations were created using Animaker and Canva. An essential part of this project was my first implementation of Animaker and my learning of its opportunities. Integrating digital tools provides an opportunity to express complex educational topics visually and clearly.</p>
+                            <p>This artifact is also relatively connected to PLO 4: the project represents the skills of implementing new digital tools and using them in education, as well as the experience of achieving a shared outcome through collaborative work. In the process of the project, I recognized not only the value of implementing innovative technology but also the importance of collaboration, creative approaches, and digital content skills in professional development.</p>
+                        </div>
+                    </div>
+
+                    <div class="overflow-hidden rounded-2xl border border-slate-300 bg-[#f4f1fa] shadow-sm">
+                        <div class="grid gap-5 p-4 sm:p-6 xl:grid-cols-[minmax(0,1fr)_12rem] xl:items-end">
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#6f759f]">Digital Media Artifact</p>
+                                <h3 class="mt-1 text-xl font-serif font-bold text-navy-900">Inclusive Education: Problems and Solutions</h3>
+                            </div>
+                            <a href="https://youtu.be/Qh5PeVjWyaU"
+                                target="_blank" rel="noopener noreferrer"
+                                class="inline-flex items-center justify-center gap-2 rounded-lg bg-navy-800 px-4 py-2.5 text-sm font-semibold text-white hover:bg-navy-900">
+                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                Watch on YouTube
+                            </a>
+                        </div>
+
+                        <div class="mx-4 mb-4 rounded-2xl border border-[#d6d0e7] bg-[#ece8f4] p-2 sm:mx-6 sm:mb-6 sm:p-3">
+                            <div class="flex aspect-video items-center justify-center overflow-hidden rounded-xl border border-slate-300 bg-black px-6 text-center shadow-xl">
+                                <div>
+                                    <i class="fa-solid fa-circle-play mb-3 text-5xl text-white" aria-hidden="true"></i>
+                                    <p class="text-sm text-white">Watch “Inclusive Education: Problems and Solutions” on YouTube.</p>
+                                    <a href="https://youtu.be/Qh5PeVjWyaU"
+                                        target="_blank" rel="noopener noreferrer"
+                                        class="mt-4 inline-flex items-center justify-center gap-2 rounded-lg bg-white px-4 py-2.5 text-sm font-semibold text-navy-900 hover:bg-slate-100">
+                                        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                        Open the video
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="border-t border-[#ded8ea] bg-gradient-to-br from-[#faf8fc] via-[#f7f9fc] to-[#fff8f5] px-4 py-6 sm:px-6 sm:py-7">
+                            <div class="mb-5">
+                                <p class="text-xs font-bold uppercase tracking-[0.16em] text-[#68749c]">Behind the scenes</p>
+                                <h4 class="mt-1 text-lg font-serif font-bold text-navy-900">Selected creation frames</h4>
+                                <p class="mt-1 text-sm text-slate-600">Four authentic scenes trace the story from its opening to its final message.</p>
+                            </div>
+                            <ol class="grid gap-4 lg:grid-cols-2" aria-label="Digital storytelling progression">
+                                <li class="rounded-2xl border border-[#dce4ef] bg-white/90 p-3 shadow-sm sm:p-4">
+                                    <div class="mb-3 flex items-center gap-3">
+                                        <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#e9e5f4] text-sm font-bold text-[#625783]">01</span>
+                                        <h5 class="font-semibold text-[#263653]">Introduction to inclusive education</h5>
+                                    </div>
+                                    <a href="./artifacts/digital-storytelling-frames/frame-1.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size frame: introduction to inclusive education" class="group block overflow-hidden rounded-xl border border-[#e6e2ed] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#716b9c]">
+                                        <img src="./artifacts/digital-storytelling-frames/frame-1.jpg" alt="Original video scene defining inclusive education as students learning together with equal access and opportunity" class="aspect-[1320/700] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]">
+                                    </a>
+                                </li>
+                                <li class="rounded-2xl border border-[#dce4ef] bg-white/90 p-3 shadow-sm sm:p-4">
+                                    <div class="mb-3 flex items-center gap-3">
+                                        <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#e3edf5] text-sm font-bold text-[#45627f]">02</span>
+                                        <h5 class="font-semibold text-[#263653]">Challenges and barriers</h5>
+                                    </div>
+                                    <a href="./artifacts/digital-storytelling-frames/frame-2.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size frame: challenges and barriers in inclusive education" class="group block overflow-hidden rounded-xl border border-[#e6e2ed] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#716b9c]">
+                                        <img src="./artifacts/digital-storytelling-frames/frame-2.jpg" alt="Original video scene describing barriers including inadequate training, negative attitudes, limited resources, and social isolation" class="aspect-[1320/700] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]">
+                                    </a>
+                                </li>
+                                <li class="rounded-2xl border border-[#dce4ef] bg-white/90 p-3 shadow-sm sm:p-4">
+                                    <div class="mb-3 flex items-center gap-3">
+                                        <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#f7e9e7] text-sm font-bold text-[#9a5f61]">03</span>
+                                        <h5 class="font-semibold text-[#263653]">Proposed solution</h5>
+                                    </div>
+                                    <a href="./artifacts/digital-storytelling-frames/frame-3.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size frame: proposed solution" class="group block overflow-hidden rounded-xl border border-[#e6e2ed] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#716b9c]">
+                                        <img src="./artifacts/digital-storytelling-frames/frame-3.jpg" alt="Original video scene proposing apps designed around the strengths and needs of people with disabilities" class="aspect-[1320/700] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]">
+                                    </a>
+                                </li>
+                                <li class="rounded-2xl border border-[#dce4ef] bg-white/90 p-3 shadow-sm sm:p-4">
+                                    <div class="mb-3 flex items-center gap-3">
+                                        <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#e6efe8] text-sm font-bold text-[#4f7159]">04</span>
+                                        <h5 class="font-semibold text-[#263653]">Final message and educational impact</h5>
+                                    </div>
+                                    <a href="./artifacts/digital-storytelling-frames/frame-4.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size frame: final message and educational impact" class="group block overflow-hidden rounded-xl border border-[#e6e2ed] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#716b9c]">
+                                        <img src="./artifacts/digital-storytelling-frames/frame-4.jpg" alt="Original video closing message about supporting disabled people to build ability, independence, and participation in society" class="aspect-[1320/700] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]">
+                                    </a>
+                                </li>
+                            </ol>
+                            <p class="mt-5 border-t border-[#e5e0eb] pt-4 text-sm leading-relaxed text-slate-600">
+                                I created this digital storytelling video using Animaker and Canva. Peers contributed to voice recording and data collection, and I coordinated the visual creation, editing, and presentation of the project.
+                            </p>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -980,27 +1274,139 @@
             <!-- ===================================================================== -->
             <section id="page-sec5" class="page-section hidden">
                 <div
-                    class="bg-white rounded-2xl p-8 sm:p-14 shadow-sm border border-slate-200 text-center max-w-3xl mx-auto">
-                    <div
-                        class="w-16 h-16 rounded-2xl bg-amber-50 text-amber-600 border border-amber-200 flex items-center justify-center mx-auto text-2xl mb-5">
-                        <i class="fa-solid fa-compass"></i>
+                    class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-200 space-y-6 max-w-5xl mx-auto">
+                    <div class="border-b border-slate-200 pb-4">
+                        <span class="text-xs font-bold uppercase tracking-wider text-navy-800">Section 5</span>
+                        <h1 class="mt-1 text-2xl sm:text-3xl font-serif font-bold text-navy-900">
+                            Digital Badge Notebook
+                        </h1>
+                        <p class="mt-2 text-slate-600">A demonstration of lifelong learning</p>
                     </div>
-                    <span
-                        class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider mb-3">
-                        Section 5 • Capstone Synthesis
-                    </span>
-                    <h1 class="text-2xl sm:text-3xl font-serif font-bold text-navy-900 mb-4">
-                        Section 5 – Professional Growth and Future Directions
-                    </h1>
-                    <div class="bg-slate-50 rounded-xl p-6 border border-slate-200 text-left sm:text-center">
-                        <p id="stub-sec5-text" class="text-slate-700 text-base sm:text-lg leading-relaxed font-medium">
-                            "Coming Soon: This section will highlight future professional goals, continued innovation, and
-                            the application of learning in educational and professional settings."
-                        </p>
-                        <button onclick="copyText('stub-sec5-text', this)"
-                            class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-navy-800 bg-white border border-slate-300 px-3 py-1.5 rounded-lg hover:bg-slate-100 transition cursor-pointer">
-                            <i class="fa-regular fa-copy"></i> Copy Stub Text
-                        </button>
+
+                    <div class="rounded-xl border border-navy-100 bg-navy-50 p-5">
+                        <h2 class="text-sm font-bold uppercase tracking-wider text-navy-900 mb-2">PLO 4: Lifelong Learning and Collaborative Leadership</h2>
+                        <p class="text-slate-700 text-sm sm:text-base leading-relaxed">Engage in lifelong learning for continuous improvement in professional practice and collaborative leadership by documenting professional growth, implementing new strategies based on current research, participating in learning communities, and leading or supporting ongoing development.</p>
+                    </div>
+
+                    <div>
+                        <h2 class="text-sm font-bold uppercase tracking-wider text-slate-500 mb-2">Course</h2>
+                        <p class="text-slate-800">EDIN 6001 5T — Integrated Studies: Education and Innovation</p>
+                    </div>
+
+                    <div>
+                        <h2 class="text-sm font-bold uppercase tracking-wider text-slate-500 mb-2">Alignment</h2>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">PLO 4</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">ISTE 2.1a — Set professional learning goals</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">ISTE 2.1b — Pursue professional interests</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">ISTE 2.1c — Stay current with research</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">OECD — Taking Responsibility</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-medium">OECD — Creating New Value</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-amber-50/60 rounded-xl p-5 border border-amber-200/80">
+                        <h2 class="text-sm font-bold uppercase tracking-wider text-amber-900 mb-2">Rationale</h2>
+                        <div class="text-slate-700 text-sm sm:text-base leading-relaxed space-y-3">
+                            <p>“Digital Badge Notebook: My Lifelong Learning Journey” is a digital badge notebook created in Adobe Express that represents my knowledge, skills, and achievements gained throughout my academic and professional development. This notebook encompasses my bachelor’s diploma, professional development courses, and evidence representing my experiences in learning about AI literacy and academic integrity. Each badge is associated with a relevant achievement or learning experience, including its verification and a brief reflection.</p>
+                            <p>This artifact is connected to PLO 4: it represents my personal responsibility for lifelong learning, my intention to observe my professional development, and my commitment to developing new competencies. These digital badges enabled me to systematize my achievements, evaluate existing competencies, and identify my future development goals. In this regard, this notebook is not simply a collection of certificates but a personal development document that represents my learning process and professional growth.</p>
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-6">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                            <div>
+                                <h2 class="font-bold text-slate-800">Digital Badge Notebook: My Lifelong Learning Journey</h2>
+                                <p class="mt-1 text-sm text-slate-500">Adobe Express digital notebook • Categorized by achievement area</p>
+                            </div>
+                            <a href="https://new.express.adobe.com/webpage/e6RglrWuDydvn"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="inline-flex items-center justify-center gap-2 rounded-lg bg-navy-800 px-4 py-2.5 text-sm font-semibold text-white hover:bg-navy-900">
+                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                Open Original Notebook
+                            </a>
+                        </div>
+
+                        <div class="mt-6 space-y-5">
+                            <article class="rounded-2xl border border-slate-200 bg-white p-5">
+                                <h3 class="text-lg font-serif font-bold text-navy-900">1. Academic Foundation</h3>
+                                <div class="mt-4 grid gap-5 lg:grid-cols-[10rem_minmax(12rem,16rem)_minmax(0,1fr)] lg:items-start">
+                                    <img src="./artifacts/digital-badge-notebook/academic-foundation-badge.jpg" alt="Academic Foundation badge" class="w-full max-w-40 rounded-xl border border-slate-200 bg-slate-50">
+                                    <img src="./artifacts/digital-badge-notebook/academic-foundation-evidence.jpg" alt="Bachelor's degree evidence" class="w-full rounded-xl border border-slate-200">
+                                    <div class="text-sm text-slate-700 space-y-3">
+                                        <p><strong>Description:</strong> This badge reflects my undergraduate academic background in Foreign Languages and Literature at Uzbekistan State World Languages University, completed in 2024.</p>
+                                        <p><strong>Evidence:</strong> Bachelor’s diploma and academic qualification.</p>
+                                        <p><strong>Reflection:</strong> This degree helped me realize that learning is lifelong. Analytical thinking, communication, and independent research formed the foundation for graduate study and my teaching practice.</p>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="rounded-2xl border border-slate-200 bg-white p-5">
+                                <h3 class="text-lg font-serif font-bold text-navy-900">2. Research and Scholarship</h3>
+                                <div class="mt-4 grid gap-5 lg:grid-cols-[10rem_minmax(12rem,16rem)_minmax(0,1fr)] lg:items-start">
+                                    <img src="./artifacts/digital-badge-notebook/research-badge.jpg" alt="Research and Scholarship badge" class="w-full max-w-40 rounded-xl border border-slate-200 bg-slate-50">
+                                    <img src="./artifacts/digital-badge-notebook/research-evidence.jpg" alt="Academic publication evidence" class="w-full rounded-xl border border-slate-200">
+                                    <div class="text-sm text-slate-700 space-y-3">
+                                        <p><strong>Description:</strong> This badge recognizes my academic publication and research interest in educational issues.</p>
+                                        <p><strong>Evidence:</strong> 2024 conference proceedings publication. <a href="https://inlibrary.uz/index.php/issues-language-training/article/view/33167" target="_blank" rel="noopener noreferrer" class="font-semibold text-navy-800 underline">View the research article</a>.</p>
+                                        <p><strong>Reflection:</strong> Writing and analyzing the article strengthened my academic research, critical thinking, and evidence-based argumentation skills.</p>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="rounded-2xl border border-slate-200 bg-white p-5">
+                                <h3 class="text-lg font-serif font-bold text-navy-900">3. Professional Competency</h3>
+                                <div class="mt-4 grid gap-5 lg:grid-cols-[10rem_minmax(12rem,16rem)_minmax(0,1fr)] lg:items-start">
+                                    <img src="./artifacts/digital-badge-notebook/professional-competency-badge.jpg" alt="Professional Competency badge" class="w-full max-w-40 rounded-xl border border-slate-200 bg-slate-50">
+                                    <img src="./artifacts/digital-badge-notebook/professional-competency-badge.jpg" alt="Second qualification category evidence" class="w-full rounded-xl border border-slate-200">
+                                    <div class="text-sm text-slate-700 space-y-3">
+                                        <p><strong>Description:</strong> This badge demonstrates attainment of the Second Qualification Category as an English teacher in 2025.</p>
+                                        <p><strong>Evidence:</strong> Professional qualification certificate and badge verification.</p>
+                                        <p><strong>Reflection:</strong> Obtaining this qualification encouraged me to review my teaching methods, address students’ needs, and continue developing through experience and reflection.</p>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="rounded-2xl border border-slate-200 bg-white p-5">
+                                <h3 class="text-lg font-serif font-bold text-navy-900">4. Professional Recognition</h3>
+                                <div class="mt-4 grid gap-5 lg:grid-cols-[10rem_minmax(12rem,16rem)_minmax(0,1fr)] lg:items-start">
+                                    <img src="./artifacts/digital-badge-notebook/professional-recognition-badge.jpg" alt="Professional Recognition badge" class="w-full max-w-40 rounded-xl border border-slate-200 bg-slate-50">
+                                    <img src="./artifacts/digital-badge-notebook/professional-recognition-evidence.jpg" alt="Secondary School No. 134 recognition evidence" class="w-full rounded-xl border border-slate-200">
+                                    <div class="text-sm text-slate-700 space-y-3">
+                                        <p><strong>Description:</strong> This badge represents honorary recognition from Secondary School No. 134 for my professional activities and contributions to education in 2025–2026.</p>
+                                        <p><strong>Evidence:</strong> School recognition certificate and professional achievement record.</p>
+                                        <p><strong>Reflection:</strong> This recognition showed that professional growth also depends on collaboration, knowledge sharing, and contributing to the quality of education.</p>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="rounded-2xl border border-slate-200 bg-white p-5">
+                                <h3 class="text-lg font-serif font-bold text-navy-900">5. AI Literacy</h3>
+                                <div class="mt-4 grid gap-5 lg:grid-cols-[10rem_minmax(12rem,16rem)_minmax(0,1fr)] lg:items-start">
+                                    <img src="./artifacts/digital-badge-notebook/ai-literacy-badge.jpg" alt="AI Literacy badge" class="w-full max-w-40 rounded-xl border border-slate-200 bg-slate-50">
+                                    <img src="./artifacts/digital-badge-notebook/ai-literacy-evidence.jpg" alt="AI Use Module evidence" class="w-full rounded-xl border border-slate-200">
+                                    <div class="text-sm text-slate-700 space-y-3">
+                                        <p><strong>Description:</strong> This badge recognizes learning about artificial intelligence applications in teaching and the learning process.</p>
+                                        <p><strong>Evidence:</strong> Completion evidence from the AI Use Module.</p>
+                                        <p><strong>Reflection:</strong> I now understand how AI can support lesson planning and individual learning, while human judgment and critical evaluation remain essential.</p>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="rounded-2xl border border-slate-200 bg-white p-5">
+                                <h3 class="text-lg font-serif font-bold text-navy-900">6. Academic Integrity</h3>
+                                <div class="mt-4 grid gap-5 lg:grid-cols-[10rem_minmax(12rem,16rem)_minmax(0,1fr)] lg:items-start">
+                                    <img src="./artifacts/digital-badge-notebook/academic-integrity-badge.jpg" alt="Academic Integrity badge" class="w-full max-w-40 rounded-xl border border-slate-200 bg-slate-50">
+                                    <img src="./artifacts/digital-badge-notebook/academic-integrity-evidence.jpg" alt="Academic Integrity and plagiarism review evidence" class="w-full rounded-xl border border-slate-200">
+                                    <div class="text-sm text-slate-700 space-y-3">
+                                        <p><strong>Description:</strong> This badge represents successful completion of the Academic Integrity and Plagiarism Review program provided by Indiana University.</p>
+                                        <p><strong>Evidence:</strong> Indiana University academic integrity certification record.</p>
+                                        <p><strong>Reflection:</strong> This learning strengthened my responsibility for accurate citation, ethical paraphrasing, and principled academic research.</p>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -1088,18 +1494,217 @@
             </section>
 
             <section id="page-sec4-reflection" class="page-section hidden">
-                <div class="bg-white rounded-2xl p-8 sm:p-14 shadow-sm border border-slate-200 text-center max-w-3xl mx-auto">
-                    <span class="inline-block px-3 py-1 rounded-full bg-navy-100 text-navy-800 text-xs font-bold uppercase tracking-wider mb-3">Section 4 Reflection</span>
-                    <h1 class="text-2xl sm:text-3xl font-serif font-bold text-navy-900">Reflection</h1>
-                    <p class="mt-4 text-slate-600">Reflection content for Section 4 will be added here.</p>
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-200 space-y-6">
+                    <div class="border-b border-slate-200 pb-4">
+                        <span class="text-xs font-bold uppercase tracking-wider text-navy-800">Critical Reflection Narrative</span>
+                        <h1 class="mt-1 text-2xl sm:text-3xl font-serif font-bold text-navy-900">Section 4: Lifelong Learning or Leadership Demonstration Artifact — Reflection</h1>
+                    </div>
+                    <div class="space-y-5">
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+                            <h2 class="font-bold text-navy-900 text-base mb-2">What?</h2>
+                            <div class="text-sm text-slate-700 leading-relaxed space-y-3">
+                                <p>I chose two artifacts for this section because they represent two complementary dimensions of professional development: learning through research and implementing innovative technology. The first artifact, “Fear of Failure and Its Impact on EFL Students’ Classroom Participation,” explores the psychological influences on students’ participation in English language lessons through observations, questionnaires, and interviews. The second artifact, a digital storytelling project titled “Inclusive Education: Problems and Solutions,” presents problems and solutions related to inclusive education through Animaker and Canva.</p>
+                                <p>Using a new tool for the first time gave me an opportunity to develop new digital skills and apply them for collaborative educational purposes. The main reason for choosing these artifacts is that they illustrate how lifelong learning, professional development, and collaborative competencies are demonstrated through different activities within PLO 4.</p>
+                            </div>
+                        </div>
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+                            <h2 class="font-bold text-navy-900 text-base mb-2">So What?</h2>
+                            <div class="text-sm text-slate-700 leading-relaxed space-y-3">
+                                <p>These experiences demonstrated that professional development develops continuously through acquiring new knowledge, reconsidering existing viewpoints, and applying learning in real-world contexts. In the first artifact, systematic observation, data collection, and analysis were important for identifying educational challenges. Schön (1983) emphasized that regular reflection on practice and analysis of professional experience are essential elements of professional development. Brookfield (2017) also explains that critical reflection helps educators re-evaluate their beliefs and practices from different perspectives.</p>
+                                <p>The second artifact gave me an opportunity to expand my knowledge and skills by using innovative technology for educational purposes. My first use of Animaker showed me that openness to learning new digital tools and applying knowledge in practice is essential. Kolb (1984) connects experience and the application of new knowledge as a fundamental element of experiential learning. Robin (2008) describes digital storytelling as an educational approach that integrates technology, creativity, and meaningful narrative.</p>
+                                <p>Both artifacts emphasized the importance of considering diverse experiences and needs in the educational process. Darling-Hammond, Hyler, and Gardner (2017) emphasize that effective professional development is grounded in active participation, collaboration, and practice-based learning.</p>
+                            </div>
+                        </div>
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+                            <h2 class="font-bold text-navy-900 text-base mb-2">Now What?</h2>
+                            <div class="text-sm text-slate-700 leading-relaxed space-y-3">
+                                <p>In my future professional career, I intend to apply this experience to improve the way I identify problems in educational settings, analyze them through research and evidence, and adapt teaching based on the results. I will continue developing my technology competencies by learning new digital tools and implementing them for educational purposes.</p>
+                                <p>Professional development is not a one-time process; it requires ongoing learning and improvement of professional practice. Knowles, Holton, and Swanson (2015) highlight that learners’ experience, independence, and professional needs play a significant role in adult education. I intend to connect new knowledge and skills with my professional needs. These two artifacts within PLO 4 helped me recognize that continuous learning, collaboration, and openness to innovative ideas are key elements of professional growth.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-200">
+                        <h2 class="text-base font-serif font-bold text-navy-900 mb-3">References</h2>
+                        <div class="bg-slate-50 rounded-xl p-6 border border-slate-200 text-xs sm:text-sm text-slate-800 space-y-3 font-serif leading-relaxed">
+                            <p class="pl-8 -indent-8">Brookfield, S. D. (2017). <em>Becoming a critically reflective teacher</em> (2nd ed.). Jossey-Bass.</p>
+                            <p class="pl-8 -indent-8">Darling-Hammond, L., Hyler, M. E., &amp; Gardner, M. (2017). <em>Effective teacher professional development</em>. Learning Policy Institute. https://learningpolicyinstitute.org/product/effective-teacher-professional-development-report</p>
+                            <p class="pl-8 -indent-8">Knowles, M. S., Holton, E. F., III, &amp; Swanson, R. A. (2015). <em>The adult learner: The definitive classic in adult education and human resource development</em> (8th ed.). Routledge.</p>
+                            <p class="pl-8 -indent-8">Kolb, D. A. (1984). <em>Experiential learning: Experience as the source of learning and development</em>. Prentice Hall.</p>
+                            <p class="pl-8 -indent-8">Robin, B. R. (2008). Digital storytelling: A powerful technology tool for the 21st century classroom. <em>Theory Into Practice, 47</em>(3), 220–228. https://doi.org/10.1080/00405840802153916</p>
+                            <p class="pl-8 -indent-8">Schön, D. A. (1983). <em>The reflective practitioner: How professionals think in action</em>. Basic Books.</p>
+                            <p class="pl-8 -indent-8">UNESCO. (2020). <em>Global education monitoring report 2020: Inclusion and education: All means</em>. UNESCO. https://unesdoc.unesco.org/ark:/48223/pf0000373718</p>
+                        </div>
+                    </div>
                 </div>
             </section>
 
             <section id="page-sec5-reflection" class="page-section hidden">
-                <div class="bg-white rounded-2xl p-8 sm:p-14 shadow-sm border border-slate-200 text-center max-w-3xl mx-auto">
-                    <span class="inline-block px-3 py-1 rounded-full bg-navy-100 text-navy-800 text-xs font-bold uppercase tracking-wider mb-3">Section 5 Reflection</span>
-                    <h1 class="text-2xl sm:text-3xl font-serif font-bold text-navy-900">Reflection</h1>
-                    <p class="mt-4 text-slate-600">Reflection content for Section 5 will be added here.</p>
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-200 space-y-6">
+                    <div class="border-b border-slate-200 pb-4">
+                        <span class="text-xs font-bold uppercase tracking-wider text-navy-800">Critical Reflection Narrative</span>
+                        <h1 class="mt-1 text-2xl sm:text-3xl font-serif font-bold text-navy-900">Section 5: Digital Badge Notebook — What, So What, Now What</h1>
+                    </div>
+
+                    <div class="space-y-5">
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+                            <h2 class="font-bold text-navy-900 text-base mb-2">What?</h2>
+                            <div class="text-sm text-slate-700 leading-relaxed space-y-3">
+                                <p>I created the digital notebook “Digital Badge Notebook: My Lifelong Learning Journey” to reflect my academic and professional development. Through this notebook, created on the Adobe Express platform, I systematically organized my knowledge and skills in education, research practice, professional qualifications, AI literacy, and academic integrity. It includes achievements such as my bachelor’s diploma, evidence of research practice, my second qualification category, professional development courses, and learning experiences associated with digital technologies.</p>
+                                <p>The first reason for choosing this artifact is that it presents my development not as a set of isolated achievements, but as a continuous process grounded in lifelong learning and self-improvement.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+                            <h2 class="font-bold text-navy-900 text-base mb-2">So What?</h2>
+                            <div class="text-sm text-slate-700 leading-relaxed space-y-3">
+                                <p>The process of creating this badge notebook demonstrated that professional development should not be limited to formal education and qualification courses, but should also include self-learning, gaining new skills, analyzing experiences, and regularly evaluating my practice. Knowles, Holton, and Swanson (2015) emphasize that self-direction, prior experience, and professional needs play an essential role in adult education. This perspective helped me consider the knowledge and skills I have acquired at different stages as part of a single developmental process.</p>
+                                <p>Zimmerman (2002) explains that goal setting, observing one’s own practice, and evaluating results are important elements of self-directed learning. While creating the digital badge notebook, organizing my achievements and connecting them to my future goals helped me understand the importance of this process.</p>
+                                <p>Furthermore, the learning experience behind each badge and the evidence of the resulting achievement distinguish this notebook from a simple collection of certificates. Kolb (1984) defines learning as a continuous process involving experience, reflection, meaning, and the application of new knowledge. From this perspective, my diploma, qualification documents, and professional development courses not only represent past achievements but also provide experiences that form the basis for further development. Gibson and colleagues (2015) view digital badges as tools for recognizing learning outcomes and competencies. Through this notebook, I gained an opportunity to demonstrate my knowledge and skills through tangible evidence and clarify their importance for my professional development.</p>
+                                <p>Another important aspect of this artifact is that it reminds me of my responsibility to develop professionally. Brookfield (2017) highlights ongoing reflection as an opportunity to critically analyze one’s perspectives and practice. Wenger (1998) defines learning as a social process developed through exchanging experiences and participating in communities of practice. The Digital Badge Notebook therefore illustrates within PLO 4 my competencies in managing my learning process, evaluating my achievements, and identifying my future career needs.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+                            <h2 class="font-bold text-navy-900 text-base mb-2">Now What?</h2>
+                            <div class="text-sm text-slate-700 leading-relaxed space-y-3">
+                                <p>I intend to continuously update this digital badge notebook and document newly acquired knowledge and professional achievements with relevant evidence. In particular, I aim to develop my knowledge in educational technology, implementing AI for educational purposes, inclusive pedagogy, scientific research, and innovative teaching approaches.</p>
+                                <p>Moreover, I consider it important to establish goals for my future development by analyzing how new learning experiences contribute to my professional growth. Overall, this artifact helped me recognize lifelong learning not as a one-time stage but as a continuous responsibility and conscious choice. Within PLO 4, I aim to develop innovative knowledge, enhance my professional practice, and continue collaborative development.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-200">
+                        <h2 class="text-base font-serif font-bold text-navy-900 mb-3">References</h2>
+                        <div class="bg-slate-50 rounded-xl p-6 border border-slate-200 text-xs sm:text-sm text-slate-800 space-y-3 font-serif leading-relaxed">
+                            <p class="pl-8 -indent-8">Abramovich, S., Schunn, C., &amp; Higashi, R. M. (2013). Are badges useful in education? It depends upon the type of badge and expertise of learner. <em>Educational Technology Research and Development, 61</em>, 217–232. https://doi.org/10.1007/s11423-013-9289-2</p>
+                            <p class="pl-8 -indent-8">Brookfield, S. D. (2017). <em>Becoming a critically reflective teacher</em> (2nd ed.). Jossey-Bass.</p>
+                            <p class="pl-8 -indent-8">Gibson, D., Ostashewski, N., Flintoff, K., Grant, S., &amp; Knight, E. (2015). Digital badges in education. <em>Education and Information Technologies, 20</em>, 403–410. https://doi.org/10.1007/s10639-013-9291-7</p>
+                            <p class="pl-8 -indent-8">Knowles, M. S., Holton, E. F., III, &amp; Swanson, R. A. (2015). <em>The adult learner: The definitive classic in adult education and human resource development</em> (8th ed.). Routledge.</p>
+                            <p class="pl-8 -indent-8">Kolb, D. A. (1984). <em>Experiential learning: Experience as the source of learning and development</em>. Prentice Hall.</p>
+                            <p class="pl-8 -indent-8">Wenger, E. (1998). <em>Communities of practice: Learning, meaning, and identity</em>. Cambridge University Press.</p>
+                            <p class="pl-8 -indent-8">Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. <em>Theory Into Practice, 41</em>(2), 64–70. https://doi.org/10.1207/s15430421tip4102_2</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="page-references" class="page-section hidden space-y-8">
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-200">
+                    <div class="border-b border-slate-200 pb-5">
+                        <span class="inline-flex items-center gap-2 rounded-full bg-navy-50 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-navy-800">
+                            <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+                            APA 7th edition
+                        </span>
+                        <h1 class="mt-3 text-2xl font-serif font-bold text-navy-900 sm:text-3xl">References</h1>
+                        <p class="mt-2 max-w-3xl text-sm leading-relaxed text-slate-600">
+                            Consolidated scholarly and professional sources cited across Sections 1–5.
+                        </p>
+                    </div>
+
+                    <div class="mt-6 space-y-4 rounded-xl border border-slate-200 bg-slate-50 p-5 text-sm leading-7 text-slate-800 sm:p-7">
+                        <p class="pl-12 -indent-12">
+                            Abramovich, S., Schunn, C., &amp; Higashi, R. M. (2013). Are badges useful in education? It depends upon the type of badge and expertise of learner. <em>Educational Technology Research and Development, 61</em>, 217–232. <a href="https://doi.org/10.1007/s11423-013-9289-2" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://doi.org/10.1007/s11423-013-9289-2</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Anderson, L. W., &amp; Krathwohl, D. R. (Eds.). (2001). <em>A taxonomy for learning, teaching, and assessing: A revision of Bloom’s taxonomy of educational objectives</em>. Longman.
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Bell, R. L., Smetana, L., &amp; Binns, I. (2005). Simplifying inquiry instruction: Assessing the inquiry level of classroom activities. <em>The Science Teacher, 72</em>(7), 30–33.
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Brookfield, S. D. (2017). <em>Becoming a critically reflective teacher</em> (2nd ed.). Jossey-Bass.
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Cranton, P. (2016). <em>Understanding and promoting transformative learning: A guide to theory and practice</em> (3rd ed.). Stylus Publishing.
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Darling-Hammond, L., Hyler, M. E., &amp; Gardner, M. (2017). <em>Effective teacher professional development</em>. Learning Policy Institute. <a href="https://learningpolicyinstitute.org/product/effective-teacher-professional-development-report" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://learningpolicyinstitute.org/product/effective-teacher-professional-development-report</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Dewey, J. (1933). <em>How we think: A restatement of the relation of reflective thinking to the educative process</em>. D. C. Heath.
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Devine, P. G. (1989). Stereotypes and prejudice: Their automatic and controlled components. <em>Journal of Personality and Social Psychology, 56</em>(1), 5–18. <a href="https://doi.org/10.1037/0022-3514.56.1.5" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://doi.org/10.1037/0022-3514.56.1.5</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Dodge, B. (1995). WebQuests: A technique for Internet-based learning. <em>Distance Educator, 1</em>(2), 10–13.
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Edmondson, A. (1999). Psychological safety and learning behavior in work teams. <em>Administrative Science Quarterly, 44</em>(2), 350–383. <a href="https://doi.org/10.2307/2666999" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://doi.org/10.2307/2666999</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Freire, P. (2000). <em>Pedagogy of the oppressed</em> (M. B. Ramos, Trans.; 30th anniversary ed.). Continuum. (Original work published 1970)
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Gay, G. (2018). <em>Culturally responsive teaching: Theory, research, and practice</em> (3rd ed.). Teachers College Press.
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Gibson, D., Ostashewski, N., Flintoff, K., Grant, S., &amp; Knight, E. (2015). Digital badges in education. <em>Education and Information Technologies, 20</em>, 403–410. <a href="https://doi.org/10.1007/s10639-013-9291-7" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://doi.org/10.1007/s10639-013-9291-7</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Henriksen, D., &amp; Richardson, C. (2017). Teachers are designers: Addressing problems of practice in education. <em>Phi Delta Kappan, 99</em>(2), 36–41. <a href="https://doi.org/10.1177/0031721717734187" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://doi.org/10.1177/0031721717734187</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Henriksen, D., Richardson, C., &amp; Mehta, R. (2017). Design thinking: A creative approach to educational problems of practice. <em>Thinking Skills and Creativity, 26</em>, 140–153. <a href="https://doi.org/10.1016/j.tsc.2017.10.001" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://doi.org/10.1016/j.tsc.2017.10.001</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Hmelo-Silver, C. E. (2004). Problem-based learning: What and how do students learn? <em>Educational Psychology Review, 16</em>(3), 235–266. <a href="https://doi.org/10.1023/B:EDPR.0000034022.16470.f3" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://doi.org/10.1023/B:EDPR.0000034022.16470.f3</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            International Society for Technology in Education. (n.d.). <em>ISTE standards: Educators</em>. <a href="https://iste.org/standards/educators" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://iste.org/standards/educators</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Kitchenham, A. (2008). The evolution of John Mezirow’s transformative learning theory. <em>Journal of Transformative Education, 6</em>(2), 104–123. <a href="https://doi.org/10.1177/1541344608322678" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://doi.org/10.1177/1541344608322678</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Kolb, D. A. (1984). <em>Experiential learning: Experience as the source of learning and development</em>. Prentice Hall.
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Knowles, M. S., Holton, E. F., III, &amp; Swanson, R. A. (2015). <em>The adult learner: The definitive classic in adult education and human resource development</em> (8th ed.). Routledge.
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Liang, W., &amp; Fung, D. (2020). Development and evaluation of a WebQuest-based teaching programme: Students’ use of exploratory talk to exercise critical thinking. <em>International Journal of Educational Research, 104</em>, Article 101652. <a href="https://doi.org/10.1016/j.ijer.2020.101652" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://doi.org/10.1016/j.ijer.2020.101652</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            March, T. (2004). The learning power of WebQuests. <em>Educational Leadership, 61</em>(4), 42–47.
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Mezirow, J. (1991). <em>Transformative dimensions of adult learning</em>. Jossey-Bass.
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Mezirow, J. (1997). Transformative learning: Theory to practice. <em>New Directions for Adult and Continuing Education, 1997</em>(74), 5–12. <a href="https://doi.org/10.1002/ace.7401" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://doi.org/10.1002/ace.7401</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            O’Bannon, B. (2000). <em>WebQuests: Creating a constructivist learning environment</em>. University of Tennessee.
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Organisation for Economic Co-operation and Development. (2019). <em>OECD future of education and skills 2030: OECD Learning Compass 2030</em>. <a href="https://www.oecd.org/en/data/tools/oecd-learning-compass-2030.html" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://www.oecd.org/en/data/tools/oecd-learning-compass-2030.html</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Robin, B. R. (2008). Digital storytelling: A powerful technology tool for the 21st century classroom. <em>Theory Into Practice, 47</em>(3), 220–228. <a href="https://doi.org/10.1080/00405840802153916" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://doi.org/10.1080/00405840802153916</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Runco, M. A., &amp; Jaeger, G. J. (2012). The standard definition of creativity. <em>Creativity Research Journal, 24</em>(1), 92–96. <a href="https://doi.org/10.1080/10400419.2012.650092" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://doi.org/10.1080/10400419.2012.650092</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Schön, D. A. (1983). <em>The reflective practitioner: How professionals think in action</em>. Basic Books.
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Taylor, E. W. (1997). Building upon the theoretical debate: A critical review of the empirical studies of Mezirow’s transformative learning theory. <em>Adult Education Quarterly, 48</em>(1), 34–59. <a href="https://doi.org/10.1177/074171369704800104" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://doi.org/10.1177/074171369704800104</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Tuckman, B. W. (1965). Developmental sequence in small groups. <em>Psychological Bulletin, 63</em>(6), 384–399. <a href="https://doi.org/10.1037/h0022100" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://doi.org/10.1037/h0022100</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            UNESCO. (2020). <em>Global education monitoring report 2020: Inclusion and education: All means</em>. <a href="https://unesdoc.unesco.org/ark:/48223/pf0000373718" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://unesdoc.unesco.org/ark:/48223/pf0000373718</a>
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Wenger, E. (1998). <em>Communities of practice: Learning, meaning, and identity</em>. Cambridge University Press.
+                        </p>
+                        <p class="pl-12 -indent-12">
+                            Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. <em>Theory Into Practice, 41</em>(2), 64–70. <a href="https://doi.org/10.1207/s15430421tip4102_2" target="_blank" rel="noopener" class="break-all text-navy-800 underline underline-offset-2">https://doi.org/10.1207/s15430421tip4102_2</a>
+                        </p>
+                    </div>
                 </div>
             </section>
 
@@ -1113,12 +1718,16 @@
                     <span class="font-semibold text-slate-700">Yulduz Nuriddinova</span> • Master of Arts in Education &amp;
                     Innovation (EDIN 6100)
                 </div>
-                <div class="flex items-center gap-4">
+                <nav aria-label="Footer navigation" class="flex flex-wrap items-center justify-center gap-4">
                     <button onclick="switchTab('home')" class="hover:text-navy-800 transition cursor-pointer">Welcome</button>
-                    <button onclick="switchTab('matrix')" class="hover:text-navy-800 transition cursor-pointer">Matrix</button>
-                    <button onclick="switchTab('sec1')" class="hover:text-navy-800 transition cursor-pointer">Sec 1</button>
-                    <button onclick="switchTab('sec2')" class="hover:text-navy-800 transition cursor-pointer">Sec 2</button>
-                </div>
+                    <button onclick="switchTab('matrix')" class="hover:text-navy-800 transition cursor-pointer">Competency Metrics</button>
+                    <button onclick="switchTab('sec1')" class="hover:text-navy-800 transition cursor-pointer">Section 1</button>
+                    <button onclick="switchTab('sec2')" class="hover:text-navy-800 transition cursor-pointer">Section 2</button>
+                    <button onclick="switchTab('sec3')" class="hover:text-navy-800 transition cursor-pointer">Section 3</button>
+                    <button onclick="switchTab('sec4')" class="hover:text-navy-800 transition cursor-pointer">Section 4</button>
+                    <button onclick="switchTab('sec5')" class="hover:text-navy-800 transition cursor-pointer">Section 5</button>
+                    <button onclick="switchTab('references')" class="hover:text-navy-800 transition cursor-pointer">References</button>
+                </nav>
             </div>
         </footer>
 
