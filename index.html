@@ -68,16 +68,41 @@
                             class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Welcome</button>
                         <button onclick="switchTab('matrix')" data-nav="matrix"
                             class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Competency Matrix</button>
-                        <button onclick="switchTab('sec1')" data-nav="sec1"
-                            class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Section 1</button>
-                        <button onclick="switchTab('sec2')" data-nav="sec2"
-                            class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Section 2</button>
-                        <button onclick="switchTab('sec3')" data-nav="sec3"
-                            class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Section 3</button>
-                        <button onclick="switchTab('sec4')" data-nav="sec4"
-                            class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Section 4</button>
-                        <button onclick="switchTab('sec5')" data-nav="sec5"
-                            class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Section 5</button>
+                        <div class="relative group">
+                            <button class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Section 1 <i class="fa-solid fa-chevron-down ml-1 text-[9px]"></i></button>
+                            <div class="absolute left-0 top-full hidden group-hover:block group-focus-within:block bg-white border border-slate-200 rounded-xl shadow-lg py-2 w-44 z-50">
+                                <button onclick="switchTab('sec1')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Artifact &amp; Rationale</button>
+                                <button onclick="switchTab('sec1-reflection')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Reflection</button>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Section 2 <i class="fa-solid fa-chevron-down ml-1 text-[9px]"></i></button>
+                            <div class="absolute left-0 top-full hidden group-hover:block group-focus-within:block bg-white border border-slate-200 rounded-xl shadow-lg py-2 w-44 z-50">
+                                <button onclick="switchTab('sec2')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Artifact &amp; Rationale</button>
+                                <button onclick="switchTab('sec2-reflection')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Reflection</button>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Section 3 <i class="fa-solid fa-chevron-down ml-1 text-[9px]"></i></button>
+                            <div class="absolute left-0 top-full hidden group-hover:block group-focus-within:block bg-white border border-slate-200 rounded-xl shadow-lg py-2 w-44 z-50">
+                                <button onclick="switchTab('sec3')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Artifact &amp; Rationale</button>
+                                <button onclick="switchTab('sec3-reflection')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Reflection</button>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Section 4 <i class="fa-solid fa-chevron-down ml-1 text-[9px]"></i></button>
+                            <div class="absolute left-0 top-full hidden group-hover:block group-focus-within:block bg-white border border-slate-200 rounded-xl shadow-lg py-2 w-44 z-50">
+                                <button onclick="switchTab('sec4')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Artifact &amp; Rationale</button>
+                                <button onclick="switchTab('sec4-reflection')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Reflection</button>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="nav-btn px-3 py-2 rounded-lg text-sm font-medium transition">Section 5 <i class="fa-solid fa-chevron-down ml-1 text-[9px]"></i></button>
+                            <div class="absolute left-0 top-full hidden group-hover:block group-focus-within:block bg-white border border-slate-200 rounded-xl shadow-lg py-2 w-44 z-50">
+                                <button onclick="switchTab('sec5')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Artifact &amp; Rationale</button>
+                                <button onclick="switchTab('sec5-reflection')" class="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-100">Reflection</button>
+                            </div>
+                        </div>
                     </nav>
 
                     <!-- Mobile Menu Button -->
@@ -100,21 +125,31 @@
                 <button onclick="switchTab('matrix'); toggleMobileMenu();" data-nav="matrix"
                     class="mobile-nav-btn w-full text-left block px-3 py-2.5 rounded-lg text-base font-medium">Competency
                     Alignment Matrix</button>
-                <button onclick="switchTab('sec1'); toggleMobileMenu();" data-nav="sec1"
-                    class="mobile-nav-btn w-full text-left block px-3 py-2.5 rounded-lg text-base font-medium">Section 1:
-                    Creativity &amp; Innovation</button>
-                <button onclick="switchTab('sec2'); toggleMobileMenu();" data-nav="sec2"
-                    class="mobile-nav-btn w-full text-left block px-3 py-2.5 rounded-lg text-base font-medium">Section 2:
-                    Instructional Methods &amp; Tech</button>
-                <button onclick="switchTab('sec3'); toggleMobileMenu();" data-nav="sec3"
-                    class="mobile-nav-btn w-full text-left block px-3 py-2.5 rounded-lg text-base font-medium">Section 3:
-                    Leadership &amp; Collaboration (Stub)</button>
-                <button onclick="switchTab('sec4'); toggleMobileMenu();" data-nav="sec4"
-                    class="mobile-nav-btn w-full text-left block px-3 py-2.5 rounded-lg text-base font-medium">Section 4:
-                    Prof. Development (Stub)</button>
-                <button onclick="switchTab('sec5'); toggleMobileMenu();" data-nav="sec5"
-                    class="mobile-nav-btn w-full text-left block px-3 py-2.5 rounded-lg text-base font-medium">Section 5:
-                    Future Directions (Stub)</button>
+                <details class="rounded-lg">
+                    <summary class="cursor-pointer px-3 py-2.5 text-base font-medium">Section 1</summary>
+                    <button onclick="switchTab('sec1'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Artifact &amp; Rationale</button>
+                    <button onclick="switchTab('sec1-reflection'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Reflection</button>
+                </details>
+                <details class="rounded-lg">
+                    <summary class="cursor-pointer px-3 py-2.5 text-base font-medium">Section 2</summary>
+                    <button onclick="switchTab('sec2'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Artifact &amp; Rationale</button>
+                    <button onclick="switchTab('sec2-reflection'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Reflection</button>
+                </details>
+                <details class="rounded-lg">
+                    <summary class="cursor-pointer px-3 py-2.5 text-base font-medium">Section 3</summary>
+                    <button onclick="switchTab('sec3'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Artifact &amp; Rationale</button>
+                    <button onclick="switchTab('sec3-reflection'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Reflection</button>
+                </details>
+                <details class="rounded-lg">
+                    <summary class="cursor-pointer px-3 py-2.5 text-base font-medium">Section 4</summary>
+                    <button onclick="switchTab('sec4'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Artifact &amp; Rationale</button>
+                    <button onclick="switchTab('sec4-reflection'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Reflection</button>
+                </details>
+                <details class="rounded-lg">
+                    <summary class="cursor-pointer px-3 py-2.5 text-base font-medium">Section 5</summary>
+                    <button onclick="switchTab('sec5'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Artifact &amp; Rationale</button>
+                    <button onclick="switchTab('sec5-reflection'); toggleMobileMenu();" class="w-full text-left block px-6 py-2 text-sm">Reflection</button>
+                </details>
             </div>
         </header>
 
@@ -478,16 +513,6 @@
                         Program Learning Outcome 1: Promote and cultivate creativity and innovative thinking for learning, service, and leadership.
                     </p>
 
-                    <!-- Section Introduction -->
-                    <div class="mt-6 bg-slate-50 rounded-xl p-5 border border-slate-200">
-                        <h2 class="text-sm font-bold uppercase tracking-wider text-navy-900 mb-2">Section Introduction</h2>
-                        <div class="text-slate-700 text-sm sm:text-base leading-relaxed space-y-3">
-                            <p>Creativity and innovation are essential components of effective education and meaningful learning. As an education professional and administrator, I believe that learning should extend beyond traditional instructional approaches and provide opportunities for individuals to explore new ideas, think critically, and address real-world challenges.</p>
-                            <p>This section of my ePortfolio focuses on <strong>MA EDIN Program Learning Outcome 1</strong>: <em>Promote and cultivate creativity and innovative thinking for learning, service, and leadership.</em></p>
-                            <p>Through my coursework, I have explored how creative instructional approaches can make learning more engaging, relevant, and connected to real-life situations. My featured project, <em>WebQuest: Job Hunting Abroad</em>, demonstrates my ability to design an inquiry-based learning experience using structured activities and relevant resources to encourage independent exploration, critical thinking, and practical problem-solving.</p>
-                            <p>This project represents my understanding of innovation as the ability to develop meaningful learning experiences that connect educational concepts with real-world needs. It also reflects my professional commitment to encouraging creativity, supporting innovative instructional practices, and contributing to continuous improvement in education.</p>
-                        </div>
-                    </div>
                 </div>
 
                 <!-- Sub-page / Block A: Artifact & Rationale -->
@@ -546,7 +571,10 @@
                     </div>
                 </div>
 
-                <!-- Sub-page / Block B: Reflection ("What, So What, Now What") -->
+            </section>
+
+            <!-- Section 1 Reflection Page -->
+            <section id="page-sec1-reflection" class="page-section hidden space-y-8">
                 <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-200 space-y-6">
                     <div class="border-b border-slate-200 pb-4">
                         <span class="text-xs font-bold uppercase tracking-wider text-navy-800">Critical Reflection
@@ -677,17 +705,6 @@
                         interdisciplinary problem-solving.
                     </p>
 
-                    <!-- Section Introduction -->
-                    <div class="mt-6 bg-slate-50 rounded-xl p-5 border border-slate-200">
-                        <h2 class="text-sm font-bold uppercase tracking-wider text-navy-900 mb-2">Section Introduction</h2>
-                        <div class="text-slate-700 text-sm sm:text-base leading-relaxed space-y-3">
-                            <p>This section highlights my intentional integration of educational technology, evidence-based instructional methodologies, and interdisciplinary learning experiences to support meaningful and transformative learning. It demonstrates my understanding of how innovative instructional approaches can encourage active participation, critical thinking, creativity, collaboration, and real-world problem-solving.</p>
-                            <p>Through my MA Education and Innovation coursework, I have explored how technology and research-informed teaching strategies can enhance learning experiences and address diverse learners' needs. I recognize that technology is most effective when it is purposefully integrated with instructional objectives and meaningful learning activities rather than used simply as a tool for delivering information.</p>
-                            <p>The featured artifact, <em>Transformative Learning Interview</em>, explores how personal and professional experiences can challenge existing assumptions, encourage critical reflection, and transform instructional practices. It highlights the importance of empathy, adaptability, learner-centered instruction, and continuous professional development in creating supportive learning environments.</p>
-                            <p>By connecting transformative learning theory with practical educational experiences, this section demonstrates my developing ability to evaluate instructional approaches, recognize opportunities for innovation, and consider how interdisciplinary perspectives and appropriate technologies can contribute to more engaging and inclusive learning experiences.</p>
-                            <p>Ultimately, this section reflects my commitment to becoming an innovative educational professional who uses evidence-based practices, creativity, and purposeful technology integration to promote transformative learning and meaningful educational change.</p>
-                        </div>
-                    </div>
                 </div>
 
                 <!-- Sub-page / Block A: Artifact & Rationale -->
@@ -770,7 +787,10 @@
                     </div>
                 </div>
 
-                <!-- Sub-page / Block B: Reflection ("What, So What, Now What") -->
+            </section>
+
+            <!-- Section 2 Reflection Page -->
+            <section id="page-sec2-reflection" class="page-section hidden space-y-8">
                 <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-200 space-y-6">
                     <div class="border-b border-slate-200 pb-4">
                         <span class="text-xs font-bold uppercase tracking-wider text-navy-800">Critical Reflection
@@ -906,10 +926,6 @@
                             <i class="fa-regular fa-copy"></i> Copy Stub Text
                         </button>
                     </div>
-                    <div class="mt-8 pt-6 border-t border-slate-100 text-xs text-slate-400">
-                        Planned Architecture: Section Introduction • Embedded Artifact &amp; Rationale • What/So What/Now
-                        What Reflection • APA Reference List
-                    </div>
                 </div>
             </section>
 
@@ -939,10 +955,6 @@
                             class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-navy-800 bg-white border border-slate-300 px-3 py-1.5 rounded-lg hover:bg-slate-100 transition cursor-pointer">
                             <i class="fa-regular fa-copy"></i> Copy Stub Text
                         </button>
-                    </div>
-                    <div class="mt-8 pt-6 border-t border-slate-100 text-xs text-slate-400">
-                        Planned Architecture: Section Introduction • Embedded Artifact &amp; Rationale • What/So What/Now
-                        What Reflection • APA Reference List
                     </div>
                 </div>
             </section>
@@ -974,9 +986,30 @@
                             <i class="fa-regular fa-copy"></i> Copy Stub Text
                         </button>
                     </div>
-                    <div class="mt-8 pt-6 border-t border-slate-100 text-xs text-slate-400">
-                        Planned Architecture: Capstone Synthesis • 5-Year Innovation Roadmap • Concluding Reflection
-                    </div>
+                </div>
+            </section>
+
+            <section id="page-sec3-reflection" class="page-section hidden">
+                <div class="bg-white rounded-2xl p-8 sm:p-14 shadow-sm border border-slate-200 text-center max-w-3xl mx-auto">
+                    <span class="inline-block px-3 py-1 rounded-full bg-navy-100 text-navy-800 text-xs font-bold uppercase tracking-wider mb-3">Section 3 Reflection</span>
+                    <h1 class="text-2xl sm:text-3xl font-serif font-bold text-navy-900">Reflection</h1>
+                    <p class="mt-4 text-slate-600">Reflection content for Section 3 will be added here.</p>
+                </div>
+            </section>
+
+            <section id="page-sec4-reflection" class="page-section hidden">
+                <div class="bg-white rounded-2xl p-8 sm:p-14 shadow-sm border border-slate-200 text-center max-w-3xl mx-auto">
+                    <span class="inline-block px-3 py-1 rounded-full bg-navy-100 text-navy-800 text-xs font-bold uppercase tracking-wider mb-3">Section 4 Reflection</span>
+                    <h1 class="text-2xl sm:text-3xl font-serif font-bold text-navy-900">Reflection</h1>
+                    <p class="mt-4 text-slate-600">Reflection content for Section 4 will be added here.</p>
+                </div>
+            </section>
+
+            <section id="page-sec5-reflection" class="page-section hidden">
+                <div class="bg-white rounded-2xl p-8 sm:p-14 shadow-sm border border-slate-200 text-center max-w-3xl mx-auto">
+                    <span class="inline-block px-3 py-1 rounded-full bg-navy-100 text-navy-800 text-xs font-bold uppercase tracking-wider mb-3">Section 5 Reflection</span>
+                    <h1 class="text-2xl sm:text-3xl font-serif font-bold text-navy-900">Reflection</h1>
+                    <p class="mt-4 text-slate-600">Reflection content for Section 5 will be added here.</p>
                 </div>
             </section>
 
